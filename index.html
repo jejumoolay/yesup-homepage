@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>디자인예숲 | 영천·경북 소상공인·농가·교회 홈페이지 제작</title>
+<meta name="description" content="영천·경북 지역 사장님·교회·농가를 위한 작지만 진짜 팔리는 홈페이지. 기본 1페이지 홈페이지(30만~50만 원·약 3일)와 카페·블로그 자동 연동·월 관리 패키지. 샘플 화면 1장을 먼저 무료로 보여드립니다.">
+<meta name="theme-color" content="#0d2118">
+<meta name="author" content="디자인예숲">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="디자인예숲">
+<meta property="og:title" content="디자인예숲 | 영천·경북 소상공인·농가·교회 홈페이지 제작">
+<meta property="og:description" content="작지만 진짜 팔리는 홈페이지. 샘플 화면 1장을 먼저 보여드리고, 마음에 안 드시면 안 하셔도 됩니다.">
+<meta property="og:url" content="https://jejumoolay.github.io/yesup-homepage/">
+<meta property="og:image" content="https://jejumoolay.github.io/yesup-homepage/images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="디자인예숲 | 영천·경북 소상공인·농가·교회 홈페이지 제작">
+<meta name="twitter:description" content="작지만 진짜 팔리는 홈페이지. 샘플 화면 1장을 먼저 보여드립니다.">
+<meta name="twitter:image" content="https://jejumoolay.github.io/yesup-homepage/images/og-cover.jpg">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "디자인예숲",
+  "description": "영천·경북 지역 소상공인·농가·교회를 위한 홈페이지 제작과 홍보 자동화",
+  "areaServed": ["영천시", "경상북도"],
+  "telephone": "+82-10-4776-5789",
+  "email": "admin@leemulak.pe.kr",
+  "url": "https://jejumoolay.github.io/yesup-homepage/",
+  "address": {"@type": "PostalAddress", "addressRegion": "경상북도", "addressLocality": "영천시", "addressCountry": "KR"},
+  "knowsAbout": ["홈페이지 제작", "웹 디자인", "홍보 자동화", "지역 소상공인 마케팅"]
+}
+</script>
+<style>
+:root{
+  --ink:#15241c;
+  --ink-soft:#4a5c52;
+  --forest-950:#0b1a13;
+  --forest-900:#10251b;
+  --forest-800:#163425;
+  --forest-700:#1f4733;
+  --forest-600:#2a5b43;
+  --moss:#7fae8f;
+  --sage:#cfe0cf;
+  --ivory:#f7f2e6;
+  --cream:#fbf8f1;
+  --paper:#fffefb;
+  --gold:#c9963f;
+  --gold-2:#e2b564;
+  --gold-soft:#f0dcb2;
+  --orange:#d97834;
+  --line:rgba(21,36,28,.10);
+  --shadow-sm:0 1px 2px rgba(11,26,19,.05),0 10px 26px -14px rgba(11,26,19,.22);
+  --shadow-lg:0 26px 60px -26px rgba(11,26,19,.38);
+  --radius:24px;
+  --wrap:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','맑은 고딕',sans-serif;font-size:16px;line-height:1.7;letter-spacing:-.01em;color:var(--ink);background:var(--cream);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--gold-2);outline-offset:3px;border-radius:6px}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}
+.reveal.d2{transition-delay:.16s}
+.reveal.d3{transition-delay:.24s}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:16px;letter-spacing:-.015em;line-height:1.3;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;text-align:center}
+.btn-gold{background:linear-gradient(135deg,#e8bc6c,#cf9a3f);color:#132a1e;box-shadow:0 14px 30px -12px rgba(207,154,63,.65)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 36px -12px rgba(207,154,63,.72)}
+.btn-ghost{border:1px solid rgba(247,242,230,.34);color:var(--ivory);background:rgba(247,242,230,.05)}
+.btn-ghost:hover{background:rgba(247,242,230,.12);transform:translateY(-2px)}
+.btn-forest{background:var(--forest-800);color:var(--ivory);box-shadow:0 14px 30px -14px rgba(16,37,27,.6)}
+.btn-forest:hover{background:var(--forest-600);transform:translateY(-2px)}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(11,26,19,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(247,242,230,.08);transition:background .3s ease,box-shadow .3s ease}
+.site-header.scrolled{background:rgba(11,26,19,.95);box-shadow:0 12px 30px -18px rgba(0,0,0,.7)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.brand{display:inline-flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:38px;height:38px;border-radius:12px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--ivory)}
+.brand-text small{font-size:9.5px;font-weight:600;letter-spacing:.2em;color:var(--gold-2);margin-top:2px}
+.nav-links{display:none}
+.nav-link{font-size:15px;font-weight:500;color:rgba(247,242,230,.82);position:relative;padding:6px 0;transition:color .2s}
+.nav-link:hover{color:var(--ivory)}
+.nav-link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--gold-2);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav-link:hover::after{transform:scaleX(1)}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:999px;background:linear-gradient(135deg,#e8bc6c,#cf9a3f);color:#132a1e;font-size:14px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 24px -12px rgba(207,154,63,.6)}
+.nav-cta:hover{transform:translateY(-1px)}
+.nav-cta .cta-short{display:none}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1px solid rgba(247,242,230,.2);background:rgba(247,242,230,.05);color:var(--ivory);cursor:pointer;flex:none}
+.nav-toggle svg{width:22px;height:22px}
+.nav-toggle .ic-close{display:none}
+.nav-toggle[aria-expanded="true"] .ic-open{display:none}
+.nav-toggle[aria-expanded="true"] .ic-close{display:block}
+.nav-mobile{position:absolute;left:0;right:0;top:100%;background:rgba(11,26,19,.98);border-bottom:1px solid rgba(247,242,230,.1);padding:8px 20px 20px;display:none}
+.nav-mobile.open{display:block;animation:drop .25s ease}
+.nav-mobile a{display:block;padding:13px 4px;font-size:16px;font-weight:600;color:rgba(247,242,230,.9);border-bottom:1px solid rgba(247,242,230,.08)}
+.nav-mobile a:last-child{border-bottom:0;color:var(--gold-2)}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (max-width:479px){.nav-cta{padding:9px 14px;font-size:13px}.nav-cta .cta-long{display:none}.nav-cta .cta-short{display:inline}}
+@media (min-width:920px){
+  .nav-links{display:flex;align-items:center;gap:30px}
+  .nav-toggle{display:none}
+  .nav-mobile{display:none !important}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--forest-950);color:var(--ivory);padding:clamp(44px,6vw,72px) 0 clamp(96px,11vw,128px)}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(900px 520px at 88% -8%,rgba(201,150,63,.26),transparent 62%),
+  radial-gradient(760px 520px at -6% 108%,rgba(127,174,143,.22),transparent 60%),
+  linear-gradient(165deg,#0d2118 0%,#153325 45%,#0b1a13 100%);}
+.hero-rings{position:absolute;right:-180px;top:-160px;width:640px;height:640px;opacity:.55;pointer-events:none}
+.hero-rings-2{position:absolute;left:-220px;bottom:-260px;width:560px;height:560px;opacity:.35;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;gap:44px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 15px 7px 12px;border:1px solid rgba(226,181,100,.4);border-radius:999px;background:rgba(226,181,100,.09);color:var(--gold-2);font-size:13px;font-weight:600;letter-spacing:.01em}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 0 4px rgba(226,181,100,.18);flex:none}
+.hero h1{margin:22px 0 0;font-size:clamp(30px,6.4vw,48px);font-weight:900;line-height:1.24;letter-spacing:-.038em;color:var(--ivory)}
+.hero h1 .hl{color:#e9c37a}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .hero h1 .hl{background:linear-gradient(100deg,#f2d391 0%,#dfa94d 52%,#f5dba4 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+}
+.hero-lead{margin:20px 0 0;max-width:33em;font-size:clamp(15.5px,1.8vw,17.5px);line-height:1.82;color:rgba(247,242,230,.8);font-weight:400}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:13.5px;color:rgba(247,242,230,.78)}
+.hero-points li{display:flex;align-items:center;gap:8px}
+.hero-points li::before{content:"✓";display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:rgba(226,181,100,.16);border:1px solid rgba(226,181,100,.45);color:var(--gold-2);font-size:10.5px;font-weight:800;flex:none}
+
+/* hero visual */
+.hero-visual{position:relative;padding:6px 4px 30px}
+.hv-window{position:relative;border-radius:18px;background:#0a1711;border:1px solid rgba(247,242,230,.16);box-shadow:0 44px 90px -34px rgba(0,0,0,.78);overflow:hidden;transform:rotate(-1.3deg);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.hero-visual:hover .hv-window{transform:rotate(0deg) translateY(-4px)}
+.hv-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:rgba(247,242,230,.06);border-bottom:1px solid rgba(247,242,230,.08)}
+.hv-bar i{width:9px;height:9px;border-radius:50%;flex:none}
+.hv-bar i:nth-child(1){background:#d97834}
+.hv-bar i:nth-child(2){background:#d9a44f}
+.hv-bar i:nth-child(3){background:#7fae8f}
+.hv-url{margin-left:8px;flex:1;min-width:0;padding:4px 10px;border-radius:6px;background:rgba(247,242,230,.08);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0;color:rgba(247,242,230,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-window img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hv-card{position:absolute;left:-4px;bottom:2px;display:flex;align-items:center;gap:12px;max-width:min(300px,86%);padding:13px 18px 13px 14px;border-radius:16px;background:var(--paper);color:var(--ink);border-left:4px solid var(--gold);box-shadow:0 26px 54px -22px rgba(0,0,0,.6);animation:float 5.5s ease-in-out infinite}
+.hv-card .ic{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#eaf2e6,#d5e6d2);color:var(--forest-700);flex:none}
+.hv-card .ic svg{width:20px;height:20px}
+.hv-card b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.02em;line-height:1.35;color:var(--forest-900)}
+.hv-card span{display:block;margin-top:1px;font-size:12px;line-height:1.5;color:var(--ink-soft)}
+@keyframes float{50%{transform:translateY(-6px)}}
+@media (min-width:960px){
+  .hero-grid{grid-template-columns:1.06fr .94fr;gap:52px}
+  .hero{padding-bottom:clamp(120px,13vw,150px)}
+}
+@media (max-width:420px){
+  .hero-actions .btn{flex:1 1 100%}
+  .hv-card{left:2px}
+}
+
+/* ---------- trust bar ---------- */
+.trust{position:relative;z-index:2;margin-top:-52px}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(21,36,28,.06)}
+.trust-item{background:var(--paper);padding:20px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.trust-item b{font-size:clamp(17px,2.1vw,22px);font-weight:900;letter-spacing:-.03em;color:var(--forest-800);line-height:1.35}
+.trust-item span{font-size:12.5px;color:var(--ink-soft);font-weight:500}
+@media (min-width:760px){.trust-grid{grid-template-columns:repeat(4,1fr)}.trust-item{padding:26px 12px}}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(64px,9vw,104px) 0}
+.sec-head{max-width:740px;margin:0 auto clamp(36px,5vw,56px);text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;font-weight:800;letter-spacing:.22em;color:#966a26;text-transform:uppercase}
+.eyebrow::before,.eyebrow::after{content:"";width:22px;height:1px;background:currentColor;opacity:.55}
+.sec-head h2{margin-top:14px;font-size:clamp(26px,4vw,40px);font-weight:900;letter-spacing:-.038em;line-height:1.26;color:var(--forest-900)}
+.sec-head p{margin:14px auto 0;max-width:36em;font-size:clamp(15px,1.7vw,17px);line-height:1.78;color:var(--ink-soft)}
+.sec-head.light h2{color:var(--ivory)}
+.sec-head.light p{color:rgba(247,242,230,.74)}
+.sec-head.light .eyebrow{color:var(--gold-2)}
+
+/* ---------- portfolio ---------- */
+.portfolio{background:var(--cream);padding-top:clamp(84px,11vw,128px)}
+.pf-grid{display:grid;gap:24px}
+.pf-card{display:flex;flex-direction:column;background:var(--paper);border-radius:var(--radius);overflow:hidden;border:1px solid rgba(21,36,28,.06);box-shadow:var(--shadow-sm);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.pf-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.pf-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--forest-900)}
+.pf-media > img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.pf-card:hover .pf-media > img{transform:scale(1.045)}
+.pf-num{position:absolute;left:14px;top:14px;z-index:2;padding:5px 11px;border-radius:999px;background:rgba(11,26,19,.62);color:var(--ivory);font-size:11px;font-weight:700;letter-spacing:.14em;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pf-media.app{display:flex;align-items:center;padding:clamp(20px,4vw,34px);color:var(--ivory)}
+.pf-media.autumn{background:radial-gradient(420px 260px at 84% 16%,rgba(232,188,108,.4),transparent 62%),linear-gradient(140deg,#2a1a11 0%,#5c3220 42%,#b3632b 100%)}
+.pf-media.prayer{background:radial-gradient(440px 280px at 16% 10%,rgba(127,174,143,.32),transparent 62%),linear-gradient(140deg,#0c1f2e 0%,#163649 46%,#1d4a49 100%)}
+.app-art{display:grid;gap:18px;width:100%;max-width:440px;margin:0 auto}
+.app-title{display:flex;flex-direction:column;align-items:flex-start}
+.app-title small{font-size:11.5px;font-weight:700;letter-spacing:.16em;color:rgba(247,242,230,.72)}
+.app-title strong{display:block;margin-top:4px;font-size:clamp(28px,4.2vw,38px);font-weight:900;letter-spacing:-.04em;line-height:1.15;color:#fffaf0}
+.app-title span{margin-top:8px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);font-size:12px;font-weight:600;color:rgba(255,250,240,.92)}
+.app-rows{display:grid;gap:8px}
+.app-rows li{display:flex;align-items:center;gap:10px;padding:9px 13px;border-radius:12px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);font-size:13px;font-weight:600;color:rgba(255,250,240,.94);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.app-rows li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 0 4px rgba(226,181,100,.16);flex:none}
+.pf-body{display:flex;flex-direction:column;flex:1;padding:24px 24px 24px}
+.pf-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.pf-tags span{padding:4px 11px;border-radius:999px;background:var(--ivory);border:1px solid rgba(31,71,51,.15);color:var(--forest-700);font-size:11.5px;font-weight:700}
+.pf-body h3{font-size:21px;font-weight:900;letter-spacing:-.03em;line-height:1.35;color:var(--forest-900)}
+.pf-body h3 small{margin-left:6px;font-size:12.5px;font-weight:500;color:var(--ink-soft);letter-spacing:0}
+.pf-desc{margin-top:10px;font-size:14.5px;line-height:1.78;color:var(--ink-soft)}
+.pf-feats{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;font-size:13px;font-weight:600;color:var(--forest-700)}
+.pf-feats li{display:flex;align-items:center;gap:6px}
+.pf-feats li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
+.pf-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:auto;padding-top:22px}
+.pf-link{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;border-radius:999px;background:var(--forest-800);color:var(--ivory);font-size:14px;font-weight:700;transition:background .2s,transform .2s}
+.pf-link:hover{background:var(--forest-600);transform:translateY(-1px)}
+.pf-link svg{width:13px;height:13px}
+.pf-url{font-size:12.5px;color:var(--ink-soft);letter-spacing:0;word-break:break-all}
+@media (min-width:780px){
+  .pf-grid{grid-template-columns:repeat(2,1fr);gap:26px}
+  .pf-media.app{aspect-ratio:16/10}
+  .app-art{grid-template-columns:1fr 1fr;align-items:center;gap:16px;max-width:none}
+  .app-rows li{font-size:12.5px;padding:8px 11px}
+  .app-title strong{font-size:34px}
+}
+
+/* ---------- services ---------- */
+.services{position:relative;overflow:hidden;background:
+  radial-gradient(700px 420px at 92% 0%,rgba(201,150,63,.17),transparent 62%),
+  radial-gradient(700px 520px at 0% 100%,rgba(127,174,143,.15),transparent 60%),
+  linear-gradient(165deg,#0e2219 0%,#143024 55%,#0b1a13 100%);color:var(--ivory)}
+.price-grid{display:grid;gap:22px;align-items:stretch}
+.price-card{position:relative;display:flex;flex-direction:column;padding:clamp(24px,3.2vw,36px);border-radius:26px;background:var(--paper);color:var(--ink);box-shadow:0 34px 70px -34px rgba(0,0,0,.6)}
+.price-card.featured{background:linear-gradient(180deg,#fffdf6 0%,#f9f2df 100%);box-shadow:0 34px 70px -34px rgba(0,0,0,.6),0 0 0 2px rgba(201,150,63,.8)}
+.pc-kicker{font-size:11.5px;font-weight:800;letter-spacing:.16em;color:#966a26}
+.pc-title{margin-top:8px;font-size:clamp(21px,2.6vw,26px);font-weight:900;letter-spacing:-.035em;line-height:1.32;color:var(--forest-900)}
+.pc-price{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:20px;padding-bottom:18px;border-bottom:1px dashed rgba(21,36,28,.2)}
+.pc-price b{font-size:clamp(28px,3.6vw,36px);font-weight:900;letter-spacing:-.035em;line-height:1.2;color:var(--forest-800)}
+.pc-price span{padding:4px 11px;border-radius:999px;background:var(--ivory);border:1px solid rgba(31,71,51,.15);color:var(--forest-700);font-size:12.5px;font-weight:700}
+.pc-sub{margin-top:8px;font-size:13px;color:var(--ink-soft)}
+.pc-list{display:grid;gap:12px;margin-top:22px;font-size:15px;font-weight:500;line-height:1.6;color:var(--ink)}
+.pc-list li{display:flex;align-items:flex-start;gap:10px}
+.pc-list li::before{content:"✓";display:grid;place-items:center;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--forest-700);color:var(--ivory);font-size:11.5px;font-weight:800;flex:none}
+.featured .pc-list li::before{background:linear-gradient(140deg,#d9a44f,#b7822f)}
+.pc-for{margin-top:22px;padding:13px 16px;border-radius:14px;background:var(--ivory);font-size:13.5px;line-height:1.65;color:var(--ink-soft)}
+.pc-for b{display:block;margin-bottom:2px;font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--forest-700)}
+.price-card .btn{margin-top:24px;width:100%}
+.promise{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;margin-top:30px}
+.promise p{display:flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;background:rgba(247,242,230,.07);border:1px solid rgba(226,181,100,.3);font-size:14px;line-height:1.5;color:rgba(247,242,230,.92)}
+.promise p b{color:var(--gold-2);font-weight:800}
+.promise .ic{font-size:17px;line-height:1}
+.price-note{margin-top:16px;text-align:center;font-size:12.5px;color:rgba(247,242,230,.55)}
+@media (min-width:880px){.price-grid{grid-template-columns:repeat(2,1fr);gap:26px}}
+
+/* FAQ */
+.faq{display:grid;gap:22px;margin-top:clamp(52px,7vw,84px)}
+.faq-title{font-size:clamp(20px,2.6vw,26px);font-weight:900;letter-spacing:-.03em;color:var(--ivory);line-height:1.35}
+.faq-title small{display:block;margin-bottom:8px;font-size:11.5px;font-weight:800;letter-spacing:.2em;color:var(--gold-2)}
+.faq-list{border-top:1px solid rgba(247,242,230,.16)}
+.faq-list details{border-bottom:1px solid rgba(247,242,230,.16)}
+.faq-list summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 2px;cursor:pointer;list-style:none;font-size:15.5px;font-weight:700;line-height:1.5;color:var(--ivory);letter-spacing:-.015em}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid rgba(226,181,100,.45);color:var(--gold-2);font-size:16px;font-weight:500;line-height:1;flex:none;transition:transform .25s ease,background .2s}
+.faq-list details[open] summary::after{transform:rotate(45deg);background:rgba(226,181,100,.14)}
+.faq-list details p{padding:0 2px 20px;max-width:58em;font-size:14.5px;line-height:1.8;color:rgba(247,242,230,.74)}
+@media (min-width:900px){.faq{grid-template-columns:.72fr 1.28fr;gap:48px;align-items:start}}
+
+/* ---------- process ---------- */
+.process{background:var(--cream)}
+.steps{display:grid;gap:20px}
+.step{position:relative;padding:30px 26px 28px;border-radius:24px;background:var(--paper);border:1px solid rgba(21,36,28,.06);box-shadow:var(--shadow-sm)}
+.step-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:15px;background:linear-gradient(140deg,var(--forest-700),var(--forest-900));color:var(--gold-2);font-size:15px;font-weight:800;letter-spacing:.04em}
+.step-tag{padding:5px 12px;border-radius:999px;background:var(--ivory);border:1px solid rgba(201,150,63,.35);color:#8a6122;font-size:12px;font-weight:700}
+.step h3{font-size:20px;font-weight:900;letter-spacing:-.03em;line-height:1.35;color:var(--forest-900)}
+.step p{margin-top:10px;font-size:14.5px;line-height:1.82;color:var(--ink-soft)}
+@media (min-width:860px){
+  .steps{grid-template-columns:repeat(3,1fr);gap:26px}
+  .step:not(:last-child)::after{content:"";position:absolute;right:-21px;top:52px;width:16px;height:16px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:rotate(45deg);opacity:.75}
+}
+
+/* ---------- contact ---------- */
+.contact{background:linear-gradient(180deg,var(--cream) 0%,#f3eddf 100%)}
+.contact-grid{display:grid;gap:26px;align-items:start}
+.ci-card{position:relative;overflow:hidden;padding:clamp(26px,3.4vw,36px);border-radius:26px;background:radial-gradient(420px 300px at 100% 0%,rgba(201,150,63,.24),transparent 65%),linear-gradient(160deg,#10261b 0%,#173726 55%,#0c1d15 100%);color:var(--ivory);box-shadow:var(--shadow-lg)}
+.ci-card h3{font-size:clamp(21px,2.6vw,25px);font-weight:900;letter-spacing:-.03em;line-height:1.35}
+.ci-card > p{margin-top:10px;font-size:14px;line-height:1.8;color:rgba(247,242,230,.74)}
+.ci-list{display:grid;gap:13px;margin-top:26px}
+.ci-list li{display:flex;align-items:center;gap:13px}
+.ci-ic{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(247,242,230,.08);border:1px solid rgba(226,181,100,.28);font-size:18px;flex:none}
+.ci-list small{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;color:rgba(247,242,230,.5);line-height:1.4}
+.ci-list a,.ci-list b{display:inline-block;font-size:16px;font-weight:700;letter-spacing:-.01em;color:var(--ivory);line-height:1.45;word-break:break-all}
+.ci-list a:hover{color:var(--gold-2)}
+.ci-note{margin-top:24px;padding-top:16px;border-top:1px solid rgba(247,242,230,.14);font-size:12.5px;color:rgba(247,242,230,.55);line-height:1.7}
+
+.inquiry{padding:clamp(24px,3.4vw,38px);border-radius:26px;background:var(--paper);border:1px solid rgba(21,36,28,.06);box-shadow:var(--shadow-lg)}
+.inquiry h3{font-size:22px;font-weight:900;letter-spacing:-.03em;color:var(--forest-900)}
+.form-intro{margin:8px 0 22px;font-size:14px;line-height:1.7;color:var(--ink-soft)}
+.inquiry .row{display:grid;gap:16px;margin-bottom:16px}
+.inquiry label{display:block;margin-bottom:16px;font-size:13.5px;font-weight:700;color:var(--forest-800)}
+.inquiry .row label{margin-bottom:0}
+.req{color:var(--orange)}
+.inquiry input,.inquiry select,.inquiry textarea{display:block;width:100%;margin-top:7px;padding:13px 15px;border:1.5px solid rgba(21,36,28,.15);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:15px;font-weight:500;letter-spacing:-.01em;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.inquiry select{padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232a5b43' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center;background-size:12px}
+.inquiry textarea{min-height:124px;resize:vertical;line-height:1.7}
+.inquiry input:focus,.inquiry select:focus,.inquiry textarea:focus{outline:none;border-color:var(--forest-600);box-shadow:0 0 0 4px rgba(42,91,67,.14)}
+.inquiry input::placeholder,.inquiry textarea::placeholder{color:#9aa79f;font-weight:400}
+.form-submit{width:100%;margin-top:2px;padding:16px 22px}
+.form-hint{margin-top:12px;font-size:12.5px;line-height:1.65;color:var(--ink-soft)}
+.form-hint b{color:var(--forest-800)}
+.form-result{display:none;margin-top:18px;padding:20px;border-radius:16px;background:linear-gradient(180deg,#f2f8f1,#e8f2e9);border:1.5px solid rgba(42,91,67,.26)}
+.form-result.show{display:block;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.res-title{font-size:16px;font-weight:800;color:var(--forest-800);line-height:1.4}
+.res-sub{margin-top:6px;font-size:13.5px;line-height:1.65;color:var(--ink-soft)}
+.res-sub b{color:var(--forest-800)}
+.res-preview{margin:14px 0 0;padding:14px 16px;max-height:250px;overflow:auto;border-radius:12px;background:#fff;border:1px solid rgba(21,36,28,.1);font-family:inherit;font-size:13.5px;line-height:1.7;letter-spacing:-.01em;color:var(--ink);white-space:pre-wrap;word-break:break-word}
+.res-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn-copy,.btn-call{flex:1 1 190px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:12px 16px;border-radius:12px;font-size:14px;font-weight:700;line-height:1.35;text-align:center;cursor:pointer;transition:background .2s,transform .15s,color .2s}
+.btn-copy{border:0;background:var(--forest-800);color:var(--ivory)}
+.btn-copy:hover{background:var(--forest-600)}
+.btn-copy.copied{background:#2c7a52}
+.btn-call{border:1.5px solid var(--forest-700);background:#fff;color:var(--forest-800);text-decoration:none}
+.btn-call:hover{background:var(--ivory)}
+@media (min-width:560px){.inquiry .row{grid-template-columns:1fr 1fr}}
+@media (min-width:940px){.contact-grid{grid-template-columns:.86fr 1.14fr;gap:40px}.ci-card{position:sticky;top:96px}}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--forest-950);color:rgba(247,242,230,.72);padding:clamp(44px,6vw,64px) 0 96px}
+.footer-grid{display:grid;gap:28px}
+.f-brand p{margin-top:14px;max-width:24em;font-size:13.5px;line-height:1.8;color:rgba(247,242,230,.6)}
+.f-info{display:grid;gap:10px;align-content:start}
+.f-info small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;color:rgba(247,242,230,.42);line-height:1.4}
+.f-info b{display:inline-block;font-size:14px;font-weight:600;color:rgba(247,242,230,.92);line-height:1.5;word-break:break-all}
+.f-info a:hover{color:var(--gold-2)}
+.f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(247,242,230,.12);font-size:12px;color:rgba(247,242,230,.45)}
+@media (min-width:820px){
+  .footer-grid{grid-template-columns:1.3fr .7fr 1fr;gap:36px}
+  .site-footer{padding-bottom:56px}
+}
+
+/* ---------- floating call ---------- */
+.fab{position:fixed;right:16px;bottom:16px;z-index:55;display:inline-flex;align-items:center;gap:8px;padding:12px 19px;border-radius:999px;background:linear-gradient(135deg,#e8bc6c,#cf9a3f);color:#132a1e;font-size:14px;font-weight:800;letter-spacing:-.01em;box-shadow:0 16px 36px -12px rgba(0,0,0,.55);transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab svg{width:16px;height:16px}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site-header" id="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="디자인예숲 홈페이지 처음으로">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="bm-g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#2f6b4f"/>
+            <stop offset="1" stop-color="#143024"/>
+          </linearGradient>
+        </defs>
+        <rect width="48" height="48" rx="13" fill="url(#bm-g)"/>
+        <path d="M24 38V20" stroke="#e6bd72" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+        <path d="M24 27c-8 0-12-4.4-12-12 8 0 12 4.6 12 12Z" fill="#9cc7a2"/>
+        <path d="M24 22.5c0-6.7 4.4-11 12-11 0 7-4.4 11-12 11Z" fill="#e6bd72"/>
+      </svg>
+      <span class="brand-text"><strong>디자인예숲</strong><small>DESIGN YESUP</small></span>
+    </a>
+
+    <nav class="nav-links" aria-label="주 메뉴">
+      <a class="nav-link" href="#portfolio">작업물</a>
+      <a class="nav-link" href="#services">서비스·가격</a>
+      <a class="nav-link" href="#process">제작 과정</a>
+      <a class="nav-link" href="#contact">문의</a>
+    </nav>
+
+    <a class="nav-cta" href="#contact"><span class="cta-long">무료 샘플 문의</span><span class="cta-short">문의</span></a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="nav-mobile" aria-expanded="false" aria-label="메뉴 열기">
+      <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="nav-mobile" aria-label="모바일 메뉴">
+    <a href="#portfolio">작업물</a>
+    <a href="#services">서비스·가격</a>
+    <a href="#process">제작 과정</a>
+    <a href="#contact">무료 샘플 문의 →</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="소개">
+    <svg class="hero-rings" viewBox="0 0 600 600" aria-hidden="true">
+      <g fill="none" stroke="rgba(226,181,100,.16)" stroke-width="1">
+        <circle cx="300" cy="300" r="70"/>
+        <circle cx="300" cy="300" r="112"/>
+        <circle cx="300" cy="300" r="154"/>
+        <circle cx="300" cy="300" r="196"/>
+        <circle cx="300" cy="300" r="238"/>
+        <circle cx="300" cy="300" r="280"/>
+      </g>
+    </svg>
+    <svg class="hero-rings-2" viewBox="0 0 600 600" aria-hidden="true">
+      <g fill="none" stroke="rgba(127,174,143,.2)" stroke-width="1">
+        <circle cx="300" cy="300" r="90"/>
+        <circle cx="300" cy="300" r="140"/>
+        <circle cx="300" cy="300" r="190"/>
+        <circle cx="300" cy="300" r="240"/>
+        <circle cx="300" cy="300" r="290"/>
+      </g>
+    </svg>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge"><i></i>영천 기반 · 광고·시각디자인 사업자</span>
+          <h1>영천·경북 지역 사장님·교회·농가를 위한 <span class="hl">작지만 진짜 팔리는</span> 홈페이지</h1>
+          <p class="hero-lead">화남면에서 직접 만들고 운영합니다. 휴대폰에서 잘 보이고, 전화·문자 문의까지 바로 이어지는 한 장 홈페이지를 약 3일이면 완성해 드립니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#contact">무료 샘플 문의 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#portfolio">포트폴리오 보기</a>
+          </div>
+          <ul class="hero-points">
+            <li>첫 상담·샘플 화면 무료</li>
+            <li>약 3일 제작</li>
+            <li>세금계산서 발행 가능</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <figure class="hv-window">
+            <div class="hv-bar">
+              <i></i><i></i><i></i>
+              <span class="hv-url">4000.podo.ne.kr — 사천교회 홈페이지 (실제 제작 사례)</span>
+            </div>
+            <img src="images/portfolio-sacheon.jpg" alt="" width="1200" height="750" fetchpriority="high">
+          </figure>
+          <div class="hv-card">
+            <span class="ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 2 6.5 5 6.5 9a6.5 6.5 0 0 1-13 0C5.5 8 8 5 12 3Z"/><path d="M12 21v-7"/></svg>
+            </span>
+            <div><b>샘플 화면 1장 무료</b><span>마음에 안 드시면 안 하셔도 됩니다</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust" aria-label="핵심 안내">
+    <div class="wrap">
+      <div class="trust-grid">
+        <div class="trust-item"><b>약 3일</b><span>제작 기간</span></div>
+        <div class="trust-item"><b>1페이지</b><span>모바일 최적화 홈페이지</span></div>
+        <div class="trust-item"><b>문자·전화</b><span>바로 연결되는 문의</span></div>
+        <div class="trust-item"><b>세금계산서</b><span>발행 가능</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section portfolio" id="portfolio">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2>직접 만들고 운영 중인 실제 작업물</h2>
+        <p>사진 몇 장과 소개 글로 시작해, 지금 실제로 손님과 성도들이 보고 있는 페이지입니다. 아래 버튼으로 직접 확인해 보세요.</p>
+      </div>
+
+      <div class="pf-grid">
+
+        <article class="pf-card reveal">
+          <div class="pf-media">
+            <span class="pf-num">01</span>
+            <img src="images/portfolio-sacheon.jpg" alt="사천교회 홈페이지 첫 화면 — 예배당과 첨탑 사진 위에 ‘평안과 기쁨을 주는 교회’ 문구" width="1200" height="750" loading="lazy">
+          </div>
+          <div class="pf-body">
+            <div class="pf-tags"><span>교회 홈페이지</span><span>자동 연동</span></div>
+            <h3>사천교회 홈페이지</h3>
+            <p class="pf-desc">다음 카페에 올리는 주보·설교·영상이 홈페이지에 자동으로 올라옵니다. 어르신 성도님도 링크 하나로 예배 안내와 이번 주 주보를 보실 수 있습니다.</p>
+            <ul class="pf-feats">
+              <li>주보·설교·영상 자동 연동</li>
+              <li>예배 시간 안내</li>
+              <li>모바일 최적화</li>
+            </ul>
+            <div class="pf-foot">
+              <a class="pf-link" href="https://4000.podo.ne.kr" target="_blank" rel="noopener">사이트 방문하기
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg>
+              </a>
+              <span class="pf-url">4000.podo.ne.kr</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pf-card reveal d1">
+          <div class="pf-media">
+            <span class="pf-num">02</span>
+            <img src="images/portfolio-seonggyeong.jpg" alt="성경철강농자재 홈페이지 첫 화면 — 3D 비닐하우스 골조와 ‘튼튼한 하우스, 믿을 수 있는 자재로’ 문구" width="1200" height="750" loading="lazy">
+          </div>
+          <div class="pf-body">
+            <div class="pf-tags"><span>농자재 매장</span><span>문자 견적 문의</span></div>
+            <h3>성경철강농자재 홈페이지</h3>
+            <p class="pf-desc">3D 비닐하우스가 움직이는 첫 화면. 취급 품목과 규모를 적으면 문의 내용이 문자 앱에 그대로 담겨 대표님 휴대폰으로 견적 문의가 이어집니다.</p>
+            <ul class="pf-feats">
+              <li>3D 첫 화면</li>
+              <li>문자 견적 문의</li>
+              <li>매장·오시는 길 안내</li>
+            </ul>
+            <div class="pf-foot">
+              <a class="pf-link" href="https://jejumoolay.github.io/seonggyeong-homepage/" target="_blank" rel="noopener">사이트 방문하기
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg>
+              </a>
+              <span class="pf-url">jejumoolay.github.io/seonggyeong-homepage</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pf-card reveal">
+          <div class="pf-media autumn app">
+            <span class="pf-num">03</span>
+            <div class="app-art">
+              <div class="app-title">
+                <small>과수원 작업일지 앱</small>
+                <strong>시월의농부</strong>
+                <span>v4.8 · Android</span>
+              </div>
+              <ul class="app-rows">
+                <li>과수원 작업일지 기록</li>
+                <li>농장 관리·기록 정리</li>
+                <li>직거래 소개 페이지</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pf-body">
+            <div class="pf-tags"><span>과수 직거래</span><span>작업일지 앱</span></div>
+            <h3>시월의농부 <small>v4.8</small></h3>
+            <p class="pf-desc">과수원 작업일지 앱과 과수 직거래 소개 페이지입니다. 수확 시기·품종·가격·택배 안내를 한 장에 담는 농가 직거래 상세페이지의 원형이기도 합니다.</p>
+            <ul class="pf-feats">
+              <li>과수원 작업일지 앱 v4.8</li>
+              <li>직거래 소개 페이지</li>
+              <li>Android 앱 배포</li>
+            </ul>
+            <div class="pf-foot">
+              <a class="pf-link" href="https://github.com/jejumoolay/october-farmer" target="_blank" rel="noopener">GitHub에서 보기
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg>
+              </a>
+              <span class="pf-url">소개 페이지: podo.ne.kr (HTTP)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pf-card reveal d1">
+          <div class="pf-media prayer app">
+            <span class="pf-num">04</span>
+            <div class="app-art">
+              <div class="app-title">
+                <small>교회 대표기도 앱</small>
+                <strong>대표기도</strong>
+                <span>AI 기도문 · 프롬프터</span>
+              </div>
+              <ul class="app-rows">
+                <li>AI 기도문 작성</li>
+                <li>프롬프터로 천천히 읽기</li>
+                <li>어느 교회나 사용</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pf-body">
+            <div class="pf-tags"><span>교회·앱</span><span>AI 기도문</span></div>
+            <h3>대표기도 앱</h3>
+            <p class="pf-desc">어느 교회에서나 쓰는 AI 기도문·프롬프터 앱입니다. 교회 홈페이지와 함께 소개해 드리거나, 성도님들이 설치 파일을 바로 내려받을 수 있게 연결해 드릴 수 있습니다.</p>
+            <ul class="pf-feats">
+              <li>AI 기도문 작성</li>
+              <li>프롬프터 표시</li>
+              <li>Android 설치 파일 배포</li>
+            </ul>
+            <div class="pf-foot">
+              <a class="pf-link" href="https://github.com/jejumoolay/sacheon-prayer-releases" target="_blank" rel="noopener">GitHub에서 보기
+                <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5"/></svg>
+              </a>
+              <span class="pf-url">github.com/jejumoolay/sacheon-prayer-releases</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="sec-head light reveal">
+        <span class="eyebrow">Service &amp; Price</span>
+        <h2>두 가지 패키지로 시작합니다</h2>
+        <p>처음에는 가게·농가·교회를 소개하는 한 장으로 충분합니다. 카페·블로그를 이미 쓰고 계시면 자동 연동 패키지로 손을 덜어 드립니다.</p>
+      </div>
+
+      <div class="price-grid">
+        <article class="price-card reveal">
+          <span class="pc-kicker">① 기본 홈페이지</span>
+          <h3 class="pc-title">기본 1페이지 홈페이지</h3>
+          <div class="pc-price"><b>30만~50만 원</b><span>약 3일</span></div>
+          <ul class="pc-list">
+            <li>모바일 최적화 (휴대폰에서 가장 잘 보이게)</li>
+            <li>가게·농가·교회 소개</li>
+            <li>지도·영업시간 안내</li>
+            <li>전화·문자 문의 버튼</li>
+          </ul>
+          <p class="pc-for"><b>이런 분께</b>일단 손님이 믿고 찾을 수 있는 “우리 페이지”가 필요한 곳</p>
+          <a class="btn btn-forest" href="#contact">이 패키지로 상담하기</a>
+        </article>
+
+        <article class="price-card featured reveal d1">
+          <span class="pc-kicker">② 자동화 · 월 관리</span>
+          <h3 class="pc-title">자동화·월 관리 패키지</h3>
+          <div class="pc-price"><b>월 5만~10만 원</b><span>매월</span></div>
+          <p class="pc-sub">또는 초기 50만~80만 원</p>
+          <ul class="pc-list">
+            <li>기존 카페·블로그 자동 연동</li>
+            <li>계절 안내·배너 교체</li>
+            <li>홍보 글 월 4편</li>
+          </ul>
+          <p class="pc-for"><b>이런 분께</b>블로그·카페를 이미 쓰고 있는데 손이 부족한 곳</p>
+          <a class="btn btn-gold" href="#contact">이 패키지로 상담하기</a>
+        </article>
+      </div>
+
+      <div class="promise reveal">
+        <p><span class="ic" aria-hidden="true">🌱</span><span><b>샘플 화면 1장을 먼저 보여 드립니다.</b> 마음에 안 드시면 안 하셔도 됩니다.</span></p>
+        <p><span class="ic" aria-hidden="true">🧾</span><span>세금계산서 발행 가능</span></p>
+      </div>
+      <p class="price-note">* 위 금액은 기본 구성을 기준으로 한 안내이며, 상담 후 내용과 분량에 맞춰 정확한 견적을 안내해 드립니다.</p>
+
+      <div class="faq">
+        <h3 class="faq-title reveal"><small>FAQ</small>자주 묻는 질문</h3>
+        <div class="faq-list reveal d1">
+          <details>
+            <summary>컴퓨터를 잘 모르는데 괜찮을까요?</summary>
+            <p>네. 카톡으로 사진과 글만 보내주시면 됩니다. 어려운 설정은 전부 직접 해 드립니다.</p>
+          </details>
+          <details>
+            <summary>다른 가게와 똑같은 페이지가 나오나요?</summary>
+            <p>아닙니다. 사진·소개·색으로 가게마다 다른 얼굴로 만듭니다.</p>
+          </details>
+          <details>
+            <summary>문의는 어디로 오나요?</summary>
+            <p>전화·문자 버튼으로 바로 연결됩니다. 성경철강농자재처럼 “문자로 견적 문의” 방식으로도 만들 수 있습니다.</p>
+          </details>
+          <details>
+            <summary>교회도 되나요?</summary>
+            <p>네. 사천교회처럼 다음 카페 주보·설교·영상을 자동으로 불러오는 방식이 됩니다. 대표기도 앱도 함께 소개해 드릴 수 있습니다.</p>
+          </details>
+          <details>
+            <summary>나중에 그만두고 싶으면요?</summary>
+            <p>기본 홈페이지는 만든 홈페이지가 그대로 남습니다. 월 관리 패키지는 월 관리만 멈추시면 됩니다.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Process</span>
+        <h2>제작 과정은 3단계, 어렵지 않습니다</h2>
+        <p>사진 2~3장과 소개 글, 영업시간만 주시면 나머지는 직접 합니다. 중간에 한 번 확인하시고 고칠 부분을 말씀해 주세요.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <div class="step-top"><span class="step-num">01</span><span class="step-tag">무료 · 10분</span></div>
+          <h3>무료 상담 · 샘플</h3>
+          <p>전화·문자·대면으로 어떤 문의가 제일 많은지 듣고, 샘플 화면 1장을 먼저 보여드립니다. 마음에 안 드시면 안 하셔도 됩니다.</p>
+        </li>
+        <li class="step reveal d1">
+          <div class="step-top"><span class="step-num">02</span><span class="step-tag">약 3일</span></div>
+          <h3>제작</h3>
+          <p>사진 2~3장과 소개 글, 영업시간만 주시면 나머지는 직접 만듭니다. 중간에 한 번 확인하시고 고칠 부분을 반영합니다.</p>
+        </li>
+        <li class="step reveal d2">
+          <div class="step-top"><span class="step-num">03</span><span class="step-tag">오픈 · 유지보수</span></div>
+          <h3>오픈 · 연결</h3>
+          <p>주소와 QR을 보내드리고 전화·문자 문의가 제대로 연결되는지 함께 확인합니다. 월 관리 패키지를 선택하시면 매월 배너·홍보 글을 챙겨드립니다.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>무료 상담 · 견적 문의</h2>
+        <p>전화, 문자, 아래 양식 중 편한 방법으로 연락 주세요. 샘플 화면 1장을 먼저 만들어 보여드리고, 마음에 안 드시면 안 하셔도 됩니다.</p>
+      </div>
+
+      <div class="contact-grid">
+        <aside class="ci-card reveal">
+          <h3>편하게 연락 주세요</h3>
+          <p>영천·경북 지역은 방문 상담도 가능합니다. 전화를 못 받으면 문자를 남겨 주시면 바로 답장드립니다.</p>
+          <ul class="ci-list">
+            <li><span class="ci-ic" aria-hidden="true">📞</span><div><small>전화</small><a href="tel:01047765789">010-4776-5789</a></div></li>
+            <li><span class="ci-ic" aria-hidden="true">💬</span><div><small>문자</small><a href="sms:01047765789">문자로 문의하기</a></div></li>
+            <li><span class="ci-ic" aria-hidden="true">✉️</span><div><small>이메일</small><a href="mailto:admin@leemulak.pe.kr">admin@leemulak.pe.kr</a></div></li>
+            <li><span class="ci-ic" aria-hidden="true">📍</span><div><small>지역</small><b>경상북도 영천시</b></div></li>
+          </ul>
+          <p class="ci-note">상호 디자인예숲 · 대표 이무락<br>광고·시각디자인업 · 영천 기반</p>
+        </aside>
+
+        <form id="inquiry-form" class="inquiry reveal d1">
+          <h3>견적 · 상담 문의</h3>
+          <p class="form-intro">아래 내용을 적으시면 <b>문자 앱</b>에 그대로 담겨 열립니다. 성함과 연락처만 꼭 적어 주세요.</p>
+
+          <div class="row">
+            <label for="inq-name">성함 <span class="req" aria-hidden="true">*</span>
+              <input id="inq-name" name="name" required placeholder="홍길동" autocomplete="name">
+            </label>
+            <label for="inq-phone">연락처 <span class="req" aria-hidden="true">*</span>
+              <input id="inq-phone" name="phone" required type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel">
+            </label>
+          </div>
+
+          <div class="row">
+            <label for="inq-org">가게·교회·농가 이름
+              <input id="inq-org" name="org" placeholder="예: ○○농원, ○○교회">
+            </label>
+            <label for="inq-service">관심 서비스
+              <select id="inq-service" name="service">
+                <option>기본 1페이지 홈페이지</option>
+                <option>자동화·월 관리 패키지</option>
+                <option>잘 모르겠어요 · 상담 먼저</option>
+              </select>
+            </label>
+          </div>
+
+          <label for="inq-msg">문의 내용
+            <textarea id="inq-msg" name="message" rows="4" placeholder="업종, 원하는 페이지, 궁금한 점을 편하게 적어주세요."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-forest form-submit">💬 문자로 문의 보내기</button>
+          <p class="form-hint">입력하신 내용이 디자인예숲 대표 휴대폰(010-4776-5789)으로 보내는 문자에 담깁니다. 버튼을 누르면 문자 앱이 열리고, 문자 앱에서 <b>전송</b>을 눌러 주셔야 접수됩니다.</p>
+
+          <div class="form-result" id="inq-result" aria-live="polite">
+            <p class="res-title">💬 문자 앱이 열렸어요!</p>
+            <p class="res-sub">문자 앱에서 <b>[전송]</b> 버튼을 눌러 주셔야 접수됩니다. 문자 앱이 열리지 않으면(PC 등) 아래 내용을 복사해서 010-4776-5789로 보내주세요.</p>
+            <pre class="res-preview" id="inq-preview"></pre>
+            <div class="res-actions">
+              <button type="button" class="btn-copy" id="inq-copy">내용 복사</button>
+              <a class="btn-call" href="tel:01047765789">📞 전화 걸기 (010-4776-5789)</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="f-brand">
+      <a class="brand" href="#top" aria-label="디자인예숲 홈페이지 처음으로">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="fm-g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2f6b4f"/>
+              <stop offset="1" stop-color="#143024"/>
+            </linearGradient>
+          </defs>
+          <rect width="48" height="48" rx="13" fill="url(#fm-g)"/>
+          <path d="M24 38V20" stroke="#e6bd72" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+          <path d="M24 27c-8 0-12-4.4-12-12 8 0 12 4.6 12 12Z" fill="#9cc7a2"/>
+          <path d="M24 22.5c0-6.7 4.4-11 12-11 0 7-4.4 11-12 11Z" fill="#e6bd72"/>
+        </svg>
+        <span class="brand-text"><strong>디자인예숲</strong><small>DESIGN YESUP</small></span>
+      </a>
+      <p>영천·경북 지역 소상공인·농가·교회를 위한 홈페이지 제작과 홍보 자동화.</p>
+    </div>
+    <ul class="f-info">
+      <li><small>상호</small><b>디자인예숲</b></li>
+      <li><small>대표</small><b>이무락</b></li>
+      <li><small>지역</small><b>경상북도 영천시</b></li>
+    </ul>
+    <ul class="f-info">
+      <li><small>연락처</small><b><a href="tel:01047765789">010-4776-5789</a></b></li>
+      <li><small>이메일</small><b><a href="mailto:admin@leemulak.pe.kr">admin@leemulak.pe.kr</a></b></li>
+    </ul>
+  </div>
+  <div class="wrap f-bottom">
+    <span>© 2026 디자인예숲. All rights reserved.</span>
+    <span>광고·시각디자인업 · 홈페이지 제작</span>
+  </div>
+</footer>
+
+<a class="fab" href="tel:01047765789" aria-label="010-4776-5789로 전화 상담">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+  <span>전화 상담</span>
+</a>
+
+<script>
+/* 디자인예숲 — 모바일 메뉴 · 헤더 상태 · 스크롤 등장 */
+(function () {
+  'use strict';
+  var header = document.getElementById('site-header');
+  var toggle = document.getElementById('nav-toggle');
+  var menu = document.getElementById('nav-mobile');
+
+  if (toggle && menu) {
+    function setMenu(open) {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    }
+    toggle.addEventListener('click', function () {
+      setMenu(!menu.classList.contains('open'));
+    });
+    Array.prototype.forEach.call(menu.querySelectorAll('a'), function (a) {
+      a.addEventListener('click', function () { setMenu(false); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); toggle.focus(); }
+    });
+  }
+
+  if (header) {
+    var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 10); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    Array.prototype.forEach.call(items, function (el) { io.observe(el); });
+  } else {
+    Array.prototype.forEach.call(items, function (el) { el.classList.add('in'); });
+  }
+})();
+
+/* 디자인예숲 — 견적·상담 문의: 입력 내용을 문자 앱(sms:)으로 보내기 */
+(function () {
+  'use strict';
+  var PHONE = '01047765789';
+  var form = document.getElementById('inquiry-form');
+  if (!form) return;
+  var result = document.getElementById('inq-result');
+  var preview = document.getElementById('inq-preview');
+  var copyBtn = document.getElementById('inq-copy');
+  var lastBody = '';
+
+  function val(id) {
+    var el = document.getElementById(id);
+    return el ? String(el.value || '').trim() : '';
+  }
+
+  function buildBody() {
+    var lines = ['[디자인예숲 홈페이지 문의]'];
+    lines.push('성함: ' + val('inq-name'));
+    lines.push('연락처: ' + val('inq-phone'));
+    var service = val('inq-service'); if (service) lines.push('관심 서비스: ' + service);
+    var org = val('inq-org'); if (org) lines.push('가게·교회 이름: ' + org);
+    var msg = val('inq-msg'); if (msg) lines.push('문의 내용: ' + msg);
+    return lines.join('\n');
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var body = buildBody();
+    lastBody = body;
+    preview.textContent = body;
+    result.classList.add('show');
+    copyBtn.textContent = '내용 복사';
+    copyBtn.classList.remove('copied');
+    /* iOS는 &body=, 그 밖(Android 등)은 ?body= */
+    var ua = navigator.userAgent || '';
+    var isIOS = /iP(hone|ad|od)/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var smsHref = 'sms:' + PHONE + (isIOS ? '&' : '?') + 'body=' + encodeURIComponent(body);
+    window.location.href = smsHref;
+  });
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    done(ok);
+  }
+
+  copyBtn.addEventListener('click', function () {
+    var text = lastBody || preview.textContent || '';
+    function done(ok) {
+      copyBtn.textContent = ok ? '✓ 복사했어요' : '복사가 안 되면 내용을 길게 눌러 선택해 주세요';
+      copyBtn.classList.toggle('copied', ok);
+      clearTimeout(copyBtn._t);
+      copyBtn._t = setTimeout(function () {
+        copyBtn.textContent = '내용 복사';
+        copyBtn.classList.remove('copied');
+      }, 2200);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  });
+})();
+</script>
+</body>
+</html>
