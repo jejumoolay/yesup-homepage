@@ -11,7 +11,10 @@
 - `images/portfolio-sacheon.jpg` — 사천교회 홈페이지 화면
 - `images/portfolio-seonggyeong.jpg` — 성경철강농자재 홈페이지 화면
 - `images/og-cover.jpg` — 카톡·SNS 공유용 미리보기 이미지
-- `images/favicon.svg` — 탭 아이콘 (숲 새싹 마크)
+- `favicon.ico`, `images/favicon-32.png`, `images/favicon-64.png`, `images/apple-touch-icon.png` — 탭·홈 화면 아이콘 (원본 디자인예숲 나뭇잎 마크)
+- `images/mark.png` — 원본 디자인예숲 나뭇잎 마크 (헤더용)
+- `images/logo-white.png` — 원본 디자인예숲 로고, 어두운 배경용 (푸터)
+- `images/logo-original.png` — 원본 디자인예숲 로고, 밝은 배경용
 
 ## 문의 폼
 
