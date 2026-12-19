@@ -134,7 +134,8 @@ ul{padding:0;list-style:none}
 .hero-grid{display:grid;gap:44px;align-items:center}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 15px 7px 12px;border:1px solid rgba(226,181,100,.4);border-radius:999px;background:rgba(226,181,100,.09);color:var(--gold-2);font-size:13px;font-weight:600;letter-spacing:.01em}
 .hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 0 4px rgba(226,181,100,.18);flex:none}
-.hero h1{margin:22px 0 0;font-size:clamp(30px,6.4vw,48px);font-weight:900;line-height:1.24;letter-spacing:-.038em;color:var(--ivory)}
+.hero h1{margin:22px 0 0;font-size:clamp(29px,5.2vw,46px);font-weight:900;line-height:1.26;letter-spacing:-.038em;color:var(--ivory)}
+.hero h1 .nw{white-space:nowrap}
 .hero h1 .hl{color:#e9c37a}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   .hero h1 .hl{background:linear-gradient(100deg,#f2d391 0%,#dfa94d 52%,#f5dba4 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
@@ -147,7 +148,7 @@ ul{padding:0;list-style:none}
 
 /* hero visual */
 .hero-visual{position:relative;padding:6px 4px 30px}
-.hv-window{position:relative;border-radius:18px;background:#0a1711;border:1px solid rgba(247,242,230,.16);box-shadow:0 44px 90px -34px rgba(0,0,0,.78);overflow:hidden;transform:rotate(-1.3deg);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.hv-window{position:relative;margin:0;border-radius:18px;background:#0a1711;border:1px solid rgba(247,242,230,.16);box-shadow:0 44px 90px -34px rgba(0,0,0,.78);overflow:hidden;transform:rotate(-1.3deg);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
 .hero-visual:hover .hv-window{transform:rotate(0deg) translateY(-4px)}
 .hv-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:rgba(247,242,230,.06);border-bottom:1px solid rgba(247,242,230,.08)}
 .hv-bar i{width:9px;height:9px;border-radius:50%;flex:none}
@@ -155,7 +156,7 @@ ul{padding:0;list-style:none}
 .hv-bar i:nth-child(2){background:#d9a44f}
 .hv-bar i:nth-child(3){background:#7fae8f}
 .hv-url{margin-left:8px;flex:1;min-width:0;padding:4px 10px;border-radius:6px;background:rgba(247,242,230,.08);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;letter-spacing:0;color:rgba(247,242,230,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hv-window img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hv-window img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .hv-card{position:absolute;left:-4px;bottom:2px;display:flex;align-items:center;gap:12px;max-width:min(300px,86%);padding:13px 18px 13px 14px;border-radius:16px;background:var(--paper);color:var(--ink);border-left:4px solid var(--gold);box-shadow:0 26px 54px -22px rgba(0,0,0,.6);animation:float 5.5s ease-in-out infinite}
 .hv-card .ic{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#eaf2e6,#d5e6d2);color:var(--forest-700);flex:none}
 .hv-card .ic svg{width:20px;height:20px}
@@ -163,12 +164,13 @@ ul{padding:0;list-style:none}
 .hv-card span{display:block;margin-top:1px;font-size:12px;line-height:1.5;color:var(--ink-soft)}
 @keyframes float{50%{transform:translateY(-6px)}}
 @media (min-width:960px){
-  .hero-grid{grid-template-columns:1.06fr .94fr;gap:52px}
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:44px}
   .hero{padding-bottom:clamp(120px,13vw,150px)}
 }
 @media (max-width:420px){
   .hero-actions .btn{flex:1 1 100%}
   .hv-card{left:2px}
+  .hero h1 .nw{white-space:normal}
 }
 
 /* ---------- trust bar ---------- */
@@ -429,7 +431,7 @@ ul{padding:0;list-style:none}
       <div class="hero-grid">
         <div class="hero-copy">
           <span class="hero-badge"><i></i>영천 기반 · 광고·시각디자인 사업자</span>
-          <h1>영천·경북 지역 사장님·교회·농가를 위한 <span class="hl">작지만 진짜 팔리는</span> 홈페이지</h1>
+          <h1>영천·경북 지역 <span class="nw">사장님·교회·농가를</span> 위한 <span class="hl">작지만 진짜 팔리는</span> 홈페이지</h1>
           <p class="hero-lead">화남면에서 직접 만들고 운영합니다. 휴대폰에서 잘 보이고, 전화·문자 문의까지 바로 이어지는 한 장 홈페이지를 약 3일이면 완성해 드립니다.</p>
           <div class="hero-actions">
             <a class="btn btn-gold" href="#contact">무료 샘플 문의 <span aria-hidden="true">→</span></a>
