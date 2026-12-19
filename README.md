@@ -2,8 +2,15 @@
 
 영천·경북 지역 소상공인·농가·교회를 위한 홈페이지 제작·홍보 자동화 — **디자인예숲** 공식 홈페이지입니다.
 
-- 주소 (GitHub Pages 미리보기): https://jejumoolay.github.io/yesup-homepage/
-- 도메인: `yesup.co.kr` (카페24 DNS 연결 후 `CNAME` 파일에 `yesup.co.kr`을 추가하면 됩니다)
+- 공식 주소: https://yesup.co.kr/
+- GitHub Pages 주소: https://jejumoolay.github.io/yesup-homepage/
+- 도메인: `yesup.co.kr` (`CNAME` 파일에 `yesup.co.kr` 설정 · HTTPS 적용)
+
+## 포트폴리오 연결 도메인
+
+- 사천교회: https://4000.podo.ne.kr/
+- 성경철강농자재: https://sk.podo.ne.kr/
+- 시월의농부 소개 페이지: https://podo.ne.kr/ (앱 저장소: https://github.com/jejumoolay/october-farmer)
 
 ## 구성
 
