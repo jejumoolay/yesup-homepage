@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>헤어해드림 | 영천 문내동 헤어살롱 · 시안</title>
+<meta name="description" content="영천 문내동 충효로 15, 문내주공아파트 인근 헤어살롱 헤어(hair)해드림. 디자인예숲 제안 시안.">
+<style>
+:root{
+  --bg:#F6F1E8; --ink:#1B2836; --ink-2:#33455A; --muted:#78838F;
+  --accent:#AC7A64; --soft:#EFE4DA; --card:#FFFDF9;
+  --line:rgba(27,40,54,.10); --line-soft:rgba(27,40,54,.06);
+  --heading-font:'Noto Serif CJK KR','Noto Serif KR',serif;
+  --logo-bg:#1B2836; --logo-ink:#F2D8C9;
+  --btn-bg:#1C2A3A; --btn-ink:#FFF8EE; --btn-shadow:rgba(28,42,58,.26);
+  --ghost-bg:rgba(255,253,249,.6); --ghost-ink:#1B2836; --ghost-line:rgba(27,40,54,.22);
+  --badge-bg:#EEE0D6; --badge-ink:#96654F; --link:#9E6B55;
+  --shadow:0 14px 34px rgba(28,42,58,.10); --shadow-sm:0 8px 22px rgba(28,42,58,.07);
+  --panel-bg:linear-gradient(150deg,#172431 0%,#2B3E53 100%); --panel-ink:#F8EFE4;
+  --panel-btn-bg:#D9A992; --panel-btn-ink:#1B2836; --panel-line:rgba(240,215,200,.42);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:hidden}
+body{font-family:'Noto Sans CJK KR','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* ---------- top / framed photo hero ---------- */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1040px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:16.5px;letter-spacing:-.01em;color:var(--ink)}
+.brand .logo{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--logo-bg);color:var(--logo-ink);font-size:16px;font-weight:700;font-family:var(--heading-font);font-style:italic}
+.brand small{font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--accent);margin-left:-2px;margin-top:5px}
+.nav .tel-btn{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:8px 14px;border-radius:999px;background:var(--ghost-bg);color:var(--ink);border:1px solid var(--ghost-line)}
+.nav .tel-btn svg{width:13px;height:13px}
+.photo{position:relative;margin:2px 16px 0;height:336px;border-radius:26px;overflow:hidden;box-shadow:0 20px 44px rgba(28,42,58,.2)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.photo .chip{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:#1B2836;background:rgba(255,250,243,.93);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.photo .chip svg{width:13px;height:13px;color:var(--accent)}
+.hero-inner{max-width:1040px;margin:0 auto;padding:24px 22px 10px}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--badge-ink);padding:6px 13px;border-radius:999px;background:var(--badge-bg);margin-bottom:14px}
+.eyebrow::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor}
+h1{font-family:var(--heading-font);font-size:36px;line-height:1.28;letter-spacing:-.03em;color:var(--ink);font-weight:700}
+h1 em{font-style:normal;color:var(--accent)}
+.hero-sub{margin-top:12px;font-size:14.5px;line-height:1.68;color:var(--ink-2);max-width:430px}
+.hero-cta{display:flex;gap:9px;margin-top:20px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:48px;padding:0 20px;border-radius:999px;font-size:14.5px;font-weight:700;letter-spacing:-.01em;border:1px solid transparent;white-space:nowrap;cursor:pointer}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-primary{background:var(--btn-bg);color:var(--btn-ink);box-shadow:0 10px 24px var(--btn-shadow)}
+.btn-ghost{background:var(--ghost-bg);color:var(--ghost-ink);border-color:var(--ghost-line)}
+
+/* ---------- highlights ---------- */
+.highlights{position:relative;z-index:4;display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:14px 16px 0;max-width:1040px;margin:0 auto}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 6px 13px;text-align:center;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:6px}
+.hl .ico{width:34px;height:34px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--accent);flex:none}
+.hl .ico svg{width:17px;height:17px}
+.hl b{font-size:12.8px;line-height:1.3;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.hl span{font-size:10.8px;color:var(--muted);line-height:1.3}
+
+/* ---------- sections ---------- */
+.sec{padding:40px 0 0}
+.kicker{font-size:11.5px;font-weight:700;letter-spacing:.2em;color:var(--accent);display:flex;align-items:center;gap:8px}
+.kicker::before{content:'';width:18px;height:1.5px;background:currentColor}
+h2{font-family:var(--heading-font);font-size:25px;line-height:1.32;letter-spacing:-.03em;margin-top:8px;font-weight:700}
+.lead{margin-top:8px;font-size:13.8px;color:var(--muted);line-height:1.68}
+
+.items{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 15px 14px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.item .badge{align-self:flex-start;display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--badge-ink);background:var(--badge-bg);padding:2px 7px;border-radius:6px;margin-bottom:8px}
+.item .name{font-size:15.5px;font-weight:700;letter-spacing:-.02em;line-height:1.35}
+.item .desc{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+.item .price{margin-top:auto;padding-top:10px;font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.item.more{background:var(--soft);border-style:dashed;box-shadow:none;justify-content:center;align-items:flex-start}
+.item.more .name{font-family:var(--heading-font);font-size:20px;color:var(--ink-2)}
+.item.more .desc{margin-top:3px}
+
+.info-cols{display:grid;gap:0}
+.info-card{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:4px 18px;box-shadow:var(--shadow)}
+.irow{display:flex;gap:12px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line-soft)}
+.irow:last-child{border-bottom:0}
+.irow .ico{width:34px;height:34px;flex:none;border-radius:12px;background:var(--soft);color:var(--accent);display:grid;place-items:center}
+.irow .ico svg{width:17px;height:17px}
+.irow .txt{min-width:0;flex:1}
+.irow .k{font-size:11.5px;color:var(--muted);letter-spacing:.04em;font-weight:700}
+.irow .v{font-size:14.2px;font-weight:700;line-height:1.55;letter-spacing:-.01em;margin-top:1px}
+.irow .v a{color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.irow .s{font-size:12.3px;color:var(--muted);font-weight:400;line-height:1.55;margin-top:2px}
+
+.side-card{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+.side-title{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.side-btns{display:grid;gap:8px;margin-top:12px}
+.sbtn{display:flex;align-items:center;gap:9px;height:46px;padding:0 15px;border-radius:14px;border:1px solid var(--line);background:var(--bg);font-size:13.5px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.sbtn svg{width:16px;height:16px;color:var(--accent);flex:none}
+.sbtn .arr{margin-left:auto;color:var(--muted);font-size:12px}
+.sbtn.tel{background:var(--ink);color:#F8EFE4;border-color:transparent}
+.sbtn.tel svg,.sbtn.tel .arr{color:#D9A992}
+.side-sub{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);margin-top:18px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.tag{font-size:12px;padding:6px 11px;border-radius:999px;background:var(--soft);color:var(--ink-2);font-weight:700}
+
+.cta-panel{margin-top:36px;border-radius:26px;padding:26px 22px 24px;background:var(--panel-bg);color:var(--panel-ink);position:relative;overflow:hidden}
+.cta-panel::after{content:'';position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;border:26px solid rgba(217,169,146,.12)}
+.cta-panel .k{font-size:11.5px;letter-spacing:.18em;font-weight:700;color:#D9A992}
+.cta-panel h3{font-family:var(--heading-font);font-size:22px;line-height:1.4;margin-top:7px;letter-spacing:-.02em;position:relative;z-index:1}
+.cta-tel{display:inline-flex;align-items:center;gap:8px;font-size:22px;font-weight:700;letter-spacing:.01em;margin-top:14px;position:relative;z-index:1}
+.cta-tel svg{width:19px;height:19px;color:#D9A992}
+.cta-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;position:relative;z-index:1}
+.cta-panel .btn-primary{background:var(--panel-btn-bg);color:var(--panel-btn-ink);box-shadow:none}
+.cta-panel .btn-ghost{background:transparent;color:var(--panel-ink);border-color:var(--panel-line)}
+
+footer{margin-top:44px;padding:26px 20px 34px;text-align:center;border-top:1px solid var(--line-soft)}
+.foot-badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.01em;color:var(--ink-2);border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px}
+.foot-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.foot-badge a,.foot-tiny a{color:inherit;text-decoration:underline;text-underline-offset:2.5px}
+.foot-tiny{margin-top:12px;font-size:11px;color:var(--muted);letter-spacing:.02em}
+.foot-note{margin:6px auto 0;font-size:10.5px;color:var(--muted);opacity:.85;line-height:1.65;max-width:440px}
+
+@media (min-width:840px){
+  .nav{padding:22px 32px}
+  .photo{height:440px;margin:0 32px;border-radius:34px}
+  .hero-inner{padding:34px 32px 14px}
+  h1{font-size:56px}
+  .hero-sub{font-size:17px;max-width:540px}
+  .btn{height:52px;padding:0 26px;font-size:15px}
+  .highlights{padding:20px 32px 0;gap:14px}
+  .hl{padding:20px 16px;flex-direction:row;justify-content:center;gap:12px;text-align:left}
+  .hl b{font-size:15px}
+  .hl span{font-size:12px}
+  .sec{padding-top:68px}
+  h2{font-size:36px}
+  .lead{font-size:15px}
+  .items{grid-template-columns:repeat(4,1fr);gap:14px}
+  .info-cols{grid-template-columns:1.2fr .8fr;gap:18px;align-items:start}
+  .side-card{margin-top:18px}
+  .cta-panel{padding:44px 44px 40px;border-radius:32px}
+  .cta-panel h3{font-size:32px}
+  .cta-tel{font-size:30px}
+  .photo img{object-position:center 45%}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV + PHOTO + HERO ============ -->
+<header>
+  <div class="nav">
+    <div class="brand"><span class="logo">H</span>헤어해드림</div>
+    <a class="tel-btn" href="tel:050713463875">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      전화
+    </a>
+  </div>
+  <div class="photo">
+    <img src="img/hero.png" alt="헤어해드림 대표 이미지 (시안용)">
+    <span class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      문내동 충효로 15 · 문내주공아파트 인근
+    </span>
+  </div>
+  <div class="hero-inner">
+    <span class="eyebrow">영천 문내동 · 헤어살롱</span>
+    <h1>오늘의 머리를<br><em>해드림</em></h1>
+    <p class="hero-sub">문내동 충효로 15. 문내주공아파트 인근에 자리한 헤어살롱입니다.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="tel:050713463875">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        전화하기
+      </a>
+      <a class="btn btn-ghost" href="https://map.naver.com/p/search/%ED%97%A4%EC%96%B4%ED%95%B4%EB%93%9C%EB%A6%BC%20%EC%98%81%EC%B2%9C" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+        오시는 길
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<div class="highlights">
+  <div class="hl">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+    <b>10:00 오픈</b><span>영업 시작</span>
+  </div>
+  <div class="hl">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+    <b>문내주공아파트</b><span>인근 · 충효로 15</span>
+  </div>
+  <div class="hl">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.2L20 19M8.5 15.8L20 5"/></svg></span>
+    <b>전화 상담</b><span>시술 · 예약 문의</span>
+  </div>
+</div>
+
+<!-- ============ SERVICE ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="kicker">SERVICE</div>
+    <h2>시술 안내</h2>
+    <p class="lead">헤어살롱 대표 시술을 예시로 담았습니다. 실제 시술 항목과 가격은 매장에 문의해 주세요.</p>
+    <div class="items">
+      <div class="item">
+        <span class="badge">CUT</span>
+        <div class="name">커트</div>
+        <div class="desc">얼굴형에 맞게 깔끔하게 다듬는 커트</div>
+        <div class="price">가격은 매장 문의</div>
+      </div>
+      <div class="item">
+        <span class="badge">PERM</span>
+        <div class="name">펌</div>
+        <div class="desc">머리결에 맞춰 상담하는 펌</div>
+        <div class="price">가격은 매장 문의</div>
+      </div>
+      <div class="item">
+        <span class="badge">COLOR</span>
+        <div class="name">염색 · 컬러</div>
+        <div class="desc">자연스러운 색감을 살리는 컬러</div>
+        <div class="price">가격은 매장 문의</div>
+      </div>
+      <div class="item more">
+        <div class="name">상담 환영</div>
+        <div class="desc">시술 메뉴와 가격은<br>매장으로 문의해 주세요</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INFO ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="kicker">VISIT</div>
+    <h2>영업 안내 · 오시는 길</h2>
+    <p class="lead">방문 전 전화로 예약 가능한 시간을 확인하시면 기다리지 않아도 됩니다.</p>
+
+    <div class="info-cols">
+      <div class="info-card">
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div class="txt">
+            <div class="k">영업 시간</div>
+            <div class="v">10:00 오픈</div>
+            <div class="s">마감 시간·휴무일은 매장에 문의해 주세요.</div>
+          </div>
+        </div>
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div class="txt">
+            <div class="k">주소</div>
+            <div class="v">경북 영천시 충효로 15, 전면 좌측호</div>
+            <div class="s">문내동 209-3 · 문내주공아파트 인근</div>
+          </div>
+        </div>
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div class="txt">
+            <div class="k">전화</div>
+            <div class="v"><a href="tel:050713463875">0507-1346-3875</a></div>
+          </div>
+        </div>
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-7-7 18-2.5-7.5z"/><path d="M11.5 14.5L21 4"/></svg></span>
+          <div class="txt">
+            <div class="k">오시는 길</div>
+            <div class="v">충효로 15 건물 1층, 전면 좌측호</div>
+            <div class="s">문내주공아파트 인근 · 네이버 지도에서 '헤어해드림'을 검색하세요.</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="side-card">
+          <div class="side-title">빠른 연결</div>
+          <div class="side-btns">
+            <a class="sbtn tel" href="tel:050713463875">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              0507-1346-3875 <span class="arr">전화</span>
+            </a>
+            <a class="sbtn" href="https://map.naver.com/p/search/%ED%97%A4%EC%96%B4%ED%95%B4%EB%93%9C%EB%A6%BC%20%EC%98%81%EC%B2%9C" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+              네이버 지도에서 보기 <span class="arr">↗</span>
+            </a>
+          </div>
+
+          <div class="side-sub">매장 정보</div>
+          <div class="tags">
+            <span class="tag">10:00 오픈</span>
+            <span class="tag">문내동 209-3</span>
+            <span class="tag">전면 좌측호 · 1층</span>
+            <span class="tag">46.08㎡</span>
+            <span class="tag">문내주공아파트 인근</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="cta-panel">
+      <div class="k">RESERVATION</div>
+      <h3>시술 상담·예약,<br>전화로 편하게 문의하세요</h3>
+      <div class="cta-tel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        0507-1346-3875
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="tel:050713463875">전화하기</a>
+        <a class="btn btn-ghost" href="https://map.naver.com/p/search/%ED%97%A4%EC%96%B4%ED%95%B4%EB%93%9C%EB%A6%BC%20%EC%98%81%EC%B2%9C" target="_blank" rel="noopener">길찾기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-badge"><span class="dot"></span>시안 제안 · <a href="https://yesup.co.kr" target="_blank" rel="noopener">디자인예숲 yesup.co.kr</a></div>
+  <div class="foot-tiny">디자인예숲 제안 시안 · 시안용 대표 이미지(실제 매장 사진 아님) · <a href="../">5곳 모아보기</a></div>
+  <div class="foot-note">이 페이지는 디자인예숲이 홈페이지 제작 제안을 위해 만든 샘플 시안이며, 헤어해드림의 공식 홈페이지가 아닙니다. 영업시간·시술·가격은 매장에 문의해 주세요.</div>
+</footer>
+
+</body>
+</html>

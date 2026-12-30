@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>돼지친구네 문외점 | 영천 문외동 숯불 돼지구이 · 시안</title>
+<meta name="description" content="영천 문외동 무궁화길 20. 2026년 12월 1일 확장 이전한 숯불 돼지고기구이 돼지친구네 문외점. 디자인예숲 제안 시안.">
+<style>
+:root{
+  --bg:#14100E; --ink:#F6ECDD; --ink-2:#E7D9C5; --muted:#A89685;
+  --accent:#F0A53C; --soft:#2A211B; --card:#1E1814;
+  --line:rgba(255,255,255,.09); --line-soft:rgba(255,255,255,.06);
+  --heading-font:'Noto Sans CJK KR','Noto Sans KR','Apple SD Gothic Neo',sans-serif;
+  --hero-text:#FFF7EA; --hero-sub:rgba(255,243,228,.84); --hero-accent:#FFB54A;
+  --hero-eyebrow:#FFC66B; --eyebrow-bg:rgba(20,16,14,.52); --eyebrow-line:rgba(255,190,110,.42);
+  --hero-shade:linear-gradient(180deg,rgba(12,9,7,.62) 0%,rgba(12,9,7,.16) 26%,rgba(16,11,8,.74) 56%,rgba(14,10,8,.98) 100%);
+  --logo-bg:#F0A53C; --logo-ink:#1A120C;
+  --nav-btn-bg:rgba(20,16,14,.5); --nav-btn-ink:#FFE9CC; --nav-btn-line:rgba(255,190,110,.4);
+  --btn-bg:#F0A53C; --btn-ink:#1E1206; --btn-shadow:rgba(0,0,0,.5);
+  --ghost-bg:rgba(255,240,220,.08); --ghost-ink:#FFEFDC; --ghost-line:rgba(255,200,130,.45);
+  --badge-bg:rgba(240,165,60,.16); --badge-ink:#FFB954; --link:#FFB954;
+  --shadow:0 14px 34px rgba(0,0,0,.45); --shadow-sm:0 8px 22px rgba(0,0,0,.3);
+  --panel-bg:linear-gradient(150deg,#3A1A10 0%,#7A2E18 55%,#B4601F 100%); --panel-ink:#FFF2E0;
+  --panel-btn-bg:#F5B24E; --panel-btn-ink:#221306; --panel-line:rgba(255,210,160,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:hidden}
+body{font-family:'Noto Sans CJK KR','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:600px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#0e0b09}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero-shade{position:absolute;inset:0;background:var(--hero-shade)}
+.nav{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:16px 20px;max-width:1040px;margin:0 auto;width:100%}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:16px;letter-spacing:-.01em;color:var(--hero-text)}
+.brand .logo{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--logo-bg);color:var(--logo-ink);font-size:14px;font-weight:700;flex:none}
+.nav .tel-btn{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:8px 14px;border-radius:999px;background:var(--nav-btn-bg);color:var(--nav-btn-ink);backdrop-filter:blur(8px);border:1px solid var(--nav-btn-line)}
+.nav .tel-btn svg{width:13px;height:13px}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1040px;margin:0 auto;padding:96px 22px 46px}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--hero-eyebrow);padding:6px 13px;border-radius:999px;background:var(--eyebrow-bg);border:1px solid var(--eyebrow-line);margin-bottom:14px;backdrop-filter:blur(6px)}
+.eyebrow::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor}
+h1{font-family:var(--heading-font);font-size:34px;line-height:1.3;letter-spacing:-.035em;color:var(--hero-text);font-weight:700}
+h1 em{font-style:normal;color:var(--hero-accent)}
+.hero-sub{margin-top:13px;font-size:14.5px;line-height:1.65;color:var(--hero-sub);max-width:430px}
+.hero-cta{display:flex;gap:9px;margin-top:21px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:48px;padding:0 20px;border-radius:999px;font-size:14.5px;font-weight:700;letter-spacing:-.01em;border:1px solid transparent;white-space:nowrap;cursor:pointer}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-primary{background:var(--btn-bg);color:var(--btn-ink);box-shadow:0 10px 24px var(--btn-shadow)}
+.btn-ghost{background:var(--ghost-bg);color:var(--ghost-ink);border-color:var(--ghost-line);backdrop-filter:blur(8px)}
+
+/* ---------- highlights ---------- */
+.highlights{position:relative;z-index:4;display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:-32px auto 0;padding:0 16px;max-width:1040px}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 6px 13px;text-align:center;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:6px}
+.hl .ico{width:34px;height:34px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--accent);flex:none}
+.hl .ico svg{width:17px;height:17px}
+.hl b{font-size:12.8px;line-height:1.3;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.hl span{font-size:10.8px;color:var(--muted);line-height:1.3}
+
+/* ---------- sections ---------- */
+.sec{padding:40px 0 0}
+.kicker{font-size:11.5px;font-weight:700;letter-spacing:.2em;color:var(--accent);display:flex;align-items:center;gap:8px}
+.kicker::before{content:'';width:18px;height:2px;background:currentColor}
+h2{font-family:var(--heading-font);font-size:25px;line-height:1.32;letter-spacing:-.035em;margin-top:8px;font-weight:700}
+.lead{margin-top:8px;font-size:13.8px;color:var(--muted);line-height:1.68}
+
+.items{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 15px 14px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.item::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),rgba(240,165,60,0))}
+.item .badge{align-self:flex-start;display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--badge-ink);background:var(--badge-bg);padding:2px 7px;border-radius:6px;margin-bottom:8px}
+.item .name{font-size:15.5px;font-weight:700;letter-spacing:-.02em;line-height:1.35}
+.item .desc{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+.item .price{margin-top:auto;padding-top:10px;font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+
+.info-cols{display:grid;gap:0}
+.info-card{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:4px 18px;box-shadow:var(--shadow)}
+.irow{display:flex;gap:12px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line-soft)}
+.irow:last-child{border-bottom:0}
+.irow .ico{width:34px;height:34px;flex:none;border-radius:12px;background:var(--soft);color:var(--accent);display:grid;place-items:center}
+.irow .ico svg{width:17px;height:17px}
+.irow .txt{min-width:0;flex:1}
+.irow .k{font-size:11.5px;color:var(--muted);letter-spacing:.04em;font-weight:700}
+.irow .v{font-size:14.2px;font-weight:700;line-height:1.55;letter-spacing:-.01em;margin-top:1px}
+.irow .v a{color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.irow .s{font-size:12.3px;color:var(--muted);font-weight:400;line-height:1.55;margin-top:2px}
+
+.side-card{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+.side-title{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.side-btns{display:grid;gap:8px;margin-top:12px}
+.sbtn{display:flex;align-items:center;gap:9px;height:46px;padding:0 15px;border-radius:14px;border:1px solid var(--line);background:#17120F;font-size:13.5px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.sbtn svg{width:16px;height:16px;color:var(--accent);flex:none}
+.sbtn .arr{margin-left:auto;color:var(--muted);font-size:12px}
+.sbtn.tel{background:var(--accent);color:#1E1206;border-color:transparent}
+.sbtn.tel svg,.sbtn.tel .arr{color:#1E1206}
+.side-sub{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);margin-top:18px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.tag{font-size:12px;padding:6px 11px;border-radius:999px;background:var(--soft);color:var(--ink-2);font-weight:700}
+
+.cta-panel{margin-top:36px;border-radius:26px;padding:26px 22px 24px;background:var(--panel-bg);color:var(--panel-ink);position:relative;overflow:hidden}
+.cta-panel::after{content:'';position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;border:26px solid rgba(255,200,120,.1)}
+.cta-panel .k{font-size:11.5px;letter-spacing:.18em;font-weight:700;color:#FFC266}
+.cta-panel h3{font-family:var(--heading-font);font-size:22px;line-height:1.4;margin-top:7px;letter-spacing:-.02em;position:relative;z-index:1}
+.cta-tel{display:inline-flex;align-items:center;gap:8px;font-size:22px;font-weight:700;letter-spacing:.01em;margin-top:14px;position:relative;z-index:1}
+.cta-tel svg{width:19px;height:19px;color:#FFC266}
+.cta-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;position:relative;z-index:1}
+.cta-panel .btn-primary{background:var(--panel-btn-bg);color:var(--panel-btn-ink);box-shadow:none}
+.cta-panel .btn-ghost{background:transparent;color:var(--panel-ink);border-color:var(--panel-line)}
+
+footer{margin-top:44px;padding:26px 20px 34px;text-align:center;border-top:1px solid var(--line-soft)}
+.foot-badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.01em;color:var(--ink-2);border:1px solid var(--line);background:var(--card);padding:8px 16px;border-radius:999px}
+.foot-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.foot-badge a,.foot-tiny a{color:inherit;text-decoration:underline;text-underline-offset:2.5px}
+.foot-tiny{margin-top:12px;font-size:11px;color:var(--muted);letter-spacing:.02em}
+.foot-note{margin:6px auto 0;font-size:10.5px;color:var(--muted);opacity:.85;line-height:1.65;max-width:440px}
+
+@media (min-width:840px){
+  .nav{padding:24px 32px}
+  .hero{min-height:660px}
+  .hero-inner{padding:120px 32px 66px}
+  h1{font-size:54px}
+  .hero-sub{font-size:17px;max-width:520px}
+  .btn{height:52px;padding:0 26px;font-size:15px}
+  .highlights{margin-top:-40px;padding:0 32px;gap:14px}
+  .hl{padding:20px 16px;flex-direction:row;justify-content:center;gap:12px;text-align:left}
+  .hl b{font-size:15px}
+  .hl span{font-size:12px}
+  .sec{padding-top:68px}
+  h2{font-size:36px}
+  .lead{font-size:15px}
+  .items{grid-template-columns:repeat(4,1fr);gap:14px}
+  .info-cols{grid-template-columns:1.2fr .8fr;gap:18px;align-items:start}
+  .side-card{margin-top:18px}
+  .cta-panel{padding:44px 44px 40px;border-radius:32px}
+  .cta-panel h3{font-size:32px}
+  .cta-tel{font-size:30px}
+  .hero-bg{object-position:center 45%}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <img class="hero-bg" src="img/hero.png" alt="돼지친구네 문외점 대표 이미지 (시안용)">
+  <div class="hero-shade"></div>
+  <div class="nav">
+    <div class="brand"><span class="logo">돼</span>돼지친구네 문외점</div>
+    <a class="tel-btn" href="tel:01029475579">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      전화
+    </a>
+  </div>
+  <div class="hero-inner">
+    <span class="eyebrow">영천 문외동 · 돼지고기구이</span>
+    <h1>문외동에서 새로 연<br>숯불 돼지구이<br><em>돼지친구네</em></h1>
+    <p class="hero-sub">2026년 12월 1일 확장 이전. 룸 2개를 갖춘 44평 매장에서 숯불 삼겹살을 만나 보세요.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="tel:01029475579">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        전화하기
+      </a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/hsl.p.f" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg>
+        인스타그램
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<div class="highlights">
+  <div class="hl">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M9.5 15l2 2 3.5-3.5"/></svg></span>
+    <b>확장 이전</b><span>2026.12.01</span>
+  </div>
+  <div class="hl">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/></svg></span>
+    <b>룸 2개</b><span>145㎡ · 44평</span>
+  </div>
+  <div class="hl">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg></span>
+    <b>평점 4.94</b><span>리뷰 128 (네이버)</span>
+  </div>
+</div>
+
+<!-- ============ MENU ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="kicker">MENU</div>
+    <h2>대표 메뉴</h2>
+    <p class="lead">네이버 플레이스에 소개된 메뉴입니다. 전체 20종 메뉴와 가격은 매장에서 확인해 주세요.</p>
+    <div class="items">
+      <div class="item">
+        <div class="name">옛날냉동삼겹살</div>
+        <div class="desc">그 시절 그 맛, 옛날 냉동삼겹살</div>
+        <div class="price">가격은 매장 문의</div>
+      </div>
+      <div class="item">
+        <div class="name">생삼겹살</div>
+        <div class="desc">숯불 위에 올려 먹는 생삼겹살</div>
+        <div class="price">가격은 매장 문의</div>
+      </div>
+      <div class="item">
+        <div class="name">항정살</div>
+        <div class="desc">고소한 기름결이 살아 있는 부위</div>
+        <div class="price">가격은 매장 문의</div>
+      </div>
+      <div class="item">
+        <div class="name">한우차돌박이</div>
+        <div class="desc">고소하게 구워 먹는 한우 차돌박이</div>
+        <div class="price">가격은 매장 문의</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INFO ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="kicker">VISIT</div>
+    <h2>영업 안내 · 오시는 길</h2>
+    <p class="lead">오늘 자리나 룸 예약은 전화로 먼저 확인하시면 편리합니다.</p>
+
+    <div class="info-cols">
+      <div class="info-card">
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div class="txt">
+            <div class="k">영업 시간</div>
+            <div class="v">17:00 오픈</div>
+            <div class="s">마감 시간·휴무일은 매장에 문의해 주세요.</div>
+          </div>
+        </div>
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div class="txt">
+            <div class="k">주소</div>
+            <div class="v">경북 영천시 무궁화길 20</div>
+            <div class="s">문외동 250-10</div>
+          </div>
+        </div>
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div class="txt">
+            <div class="k">전화</div>
+            <div class="v"><a href="tel:01029475579">010-2947-5579</a></div>
+          </div>
+        </div>
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg></span>
+          <div class="txt">
+            <div class="k">인스타그램</div>
+            <div class="v"><a href="https://www.instagram.com/hsl.p.f" target="_blank" rel="noopener">@hsl.p.f</a></div>
+            <div class="s">새 소식과 사진은 인스타그램에서 만나 보세요.</div>
+          </div>
+        </div>
+        <div class="irow">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <div class="txt">
+            <div class="k">본점 안내</div>
+            <div class="v">돼지친구네 · 영천시 망정1길 186</div>
+            <div class="s">054-337-2225 · 2017년부터 이어 온 본점입니다.</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="side-card">
+          <div class="side-title">빠른 연결</div>
+          <div class="side-btns">
+            <a class="sbtn tel" href="tel:01029475579">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              010-2947-5579 <span class="arr">전화</span>
+            </a>
+            <a class="sbtn" href="https://www.instagram.com/hsl.p.f" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg>
+              인스타그램 @hsl.p.f <span class="arr">↗</span>
+            </a>
+            <a class="sbtn" href="https://map.naver.com/p/search/%EB%8F%BC%EC%A7%80%EC%B9%9C%EA%B5%AC%EB%84%A4%20%EB%AC%B8%EC%99%B8%EC%A0%90" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+              네이버 지도·예약 <span class="arr">↗</span>
+            </a>
+          </div>
+
+          <div class="side-sub">매장 정보</div>
+          <div class="tags">
+            <span class="tag">룸 2개</span>
+            <span class="tag">144.95㎡ (44평)</span>
+            <span class="tag">17:00 오픈</span>
+            <span class="tag">네이버 예약</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="cta-panel">
+      <div class="k">RESERVATION</div>
+      <h3>모임·회식 자리,<br>룸 예약은 전화로 문의하세요</h3>
+      <div class="cta-tel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        010-2947-5579
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="tel:01029475579">전화하기</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/hsl.p.f" target="_blank" rel="noopener">인스타그램 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-badge"><span class="dot"></span>시안 제안 · <a href="https://yesup.co.kr" target="_blank" rel="noopener">디자인예숲 yesup.co.kr</a></div>
+  <div class="foot-tiny">디자인예숲 제안 시안 · 시안용 대표 이미지(실제 매장 사진 아님) · <a href="../">5곳 모아보기</a></div>
+  <div class="foot-note">이 페이지는 디자인예숲이 홈페이지 제작 제안을 위해 만든 샘플 시안이며, 돼지친구네 문외점의 공식 홈페이지가 아닙니다. 영업시간·메뉴·가격은 매장에 문의해 주세요.</div>
+</footer>
+
+</body>
+</html>
