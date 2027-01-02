@@ -1,0 +1,894 @@
+{
+  "source": "attachments/2027-01-03",
+  "counts": {
+    "signageBoards": 9,
+    "renders": 16,
+    "sculptures": 8,
+    "packaging": 9,
+    "comparePairs": 6,
+    "totalDesignImages": 42
+  },
+  "signageGroups": [
+    {
+      "key": "all",
+      "label": "전체"
+    },
+    {
+      "key": "board",
+      "label": "간판개선사업 도판"
+    },
+    {
+      "key": "render",
+      "label": "3D 투시도 (주·야)"
+    },
+    {
+      "key": "public",
+      "label": "경관조형물·공공디자인"
+    }
+  ],
+  "boards": [
+    {
+      "id": 1,
+      "slug": "signage-01-hyeonpung-1",
+      "group": "board",
+      "title": "현풍중앙로 간판정비사업 (2차) — 1",
+      "place": "대구 달성 · 현풍중앙로",
+      "desc": "주·야간 경관 시뮬레이션과 정비 전후 비교, 돌출간판·채널문자 구조 상세까지 담은 간판개선사업 도판.",
+      "file": "assets/signage/signage-01-hyeonpung-1.webp",
+      "card": "assets/signage/signage-01-hyeonpung-1-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "signage-02-hyeonpung-2",
+      "group": "board",
+      "title": "현풍중앙로 간판정비사업 (2차) — 2",
+      "place": "대구 달성 · 현풍중앙로",
+      "desc": "일번지·신화·나비엘라·WITCH COFFEE 등 점포별 간판 디자인과 설치 구조를 담은 도판.",
+      "file": "assets/signage/signage-02-hyeonpung-2.webp",
+      "card": "assets/signage/signage-02-hyeonpung-2-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "signage-03-jinbo",
+      "group": "board",
+      "title": "진보면소재지 가로경관 간판개선사업",
+      "place": "경북 청송 · 진보면",
+      "desc": "‘아름다운 풍경, 노래가 되다’ — 건물 전경 조감도와 간판 표준안, 주·야간 연출을 함께 담았습니다.",
+      "file": "assets/signage/signage-03-jinbo.webp",
+      "card": "assets/signage/signage-03-jinbo-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "signage-04-yonggung-1",
+      "group": "board",
+      "title": "용궁면소재지 가로경관 간판개선사업 — 1",
+      "place": "경북 예천 · 용궁면",
+      "desc": "‘웃음이 피는 거리, 고향을 다시 찾아’ — 대상건물 1 조감도와 대박식당·꽃다방·동아당약국 등의 간판 안.",
+      "file": "assets/signage/signage-04-yonggung-1.webp",
+      "card": "assets/signage/signage-04-yonggung-1-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "signage-05-yonggung-2",
+      "group": "board",
+      "title": "용궁면소재지 가로경관 간판개선사업 — 2",
+      "place": "경북 예천 · 용궁면",
+      "desc": "대상건물 2 조감도와 황태촌·이화세탁소·오복식당·일신전파사 등의 간판 안, 정비 전후 비교.",
+      "file": "assets/signage/signage-05-yonggung-2.webp",
+      "card": "assets/signage/signage-05-yonggung-2-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "signage-06-nammungil-1",
+      "group": "board",
+      "title": "걷고싶은 남문길 간판개선사업 — 1",
+      "place": "남문시장 배너거리 ~ 명덕 배너거리",
+      "desc": "‘전통과 미래를 이어주는 징검다리’ — 동산빌딩 일대 조감도와 점포별 표준디자인·구조도.",
+      "file": "assets/signage/signage-06-nammungil-1.webp",
+      "card": "assets/signage/signage-06-nammungil-1-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "signage-07-nammungil-2",
+      "group": "board",
+      "title": "걷고싶은 남문길 간판개선사업 — 2",
+      "place": "남문시장 배너거리 ~ 명덕 배너거리",
+      "desc": "해동주단·글로리아플라워·뮤즈기타 등 점포 간판의 주·야간 조감도와 표준디자인·구조도.",
+      "file": "assets/signage/signage-07-nammungil-2.webp",
+      "card": "assets/signage/signage-07-nammungil-2-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "signage-08-dalseong-1",
+      "group": "board",
+      "title": "달성 관문 간판개선사업 — 1",
+      "place": "대구 달성",
+      "desc": "‘달성 그리고, 미래를 꿈꾸다’ — 명품가구프라자·대양공조·천지부동산·드림장갑 일대 조감도.",
+      "file": "assets/signage/signage-08-dalseong-1.webp",
+      "card": "assets/signage/signage-08-dalseong-1-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "signage-09-dalseong-2",
+      "group": "board",
+      "title": "달성 관문 간판개선사업 — 2",
+      "place": "대구 달성",
+      "desc": "옥포한의원·야무진옷수선·백송사주·천년식당 일대의 야간 경관 조감도와 간판 상세.",
+      "file": "assets/signage/signage-09-dalseong-2.webp",
+      "card": "assets/signage/signage-09-dalseong-2-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    }
+  ],
+  "renders": [
+    {
+      "id": 1,
+      "slug": "render-01-chumuseon-day",
+      "group": "render",
+      "mood": "day",
+      "title": "영천 최무선로 204 — 주간",
+      "place": "경북 영천 · 최무선로 204",
+      "desc": "라이온스클럽·효성종합건설·일성건설·영천시협의회·서문할인마트 등이 들어선 건물의 간판 입면 투시도.",
+      "file": "assets/signage/render-01-chumuseon-day.webp",
+      "card": "assets/signage/render-01-chumuseon-day-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "render-02-chumuseon-night",
+      "group": "render",
+      "mood": "night",
+      "title": "영천 최무선로 204 — 야간",
+      "place": "경북 영천 · 최무선로 204",
+      "desc": "같은 구도의 야간 연출. 채널문자·라이트박스 간판이 어두운 거리에서 건물을 떠받칩니다.",
+      "file": "assets/signage/render-02-chumuseon-night.webp",
+      "card": "assets/signage/render-02-chumuseon-night-card.webp",
+      "size": [
+        1600,
+        810
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "render-03-gyeongsang-day",
+      "group": "render",
+      "mood": "day",
+      "title": "경상감영1길 100 — 주간",
+      "place": "대구 · 경상감영1길 100",
+      "desc": "공원김밥&커피·장터국수·다원·경유스튜디오 등이 들어선 모서리 건물의 주간 입면 투시도.",
+      "file": "assets/signage/render-03-gyeongsang-day.webp",
+      "card": "assets/signage/render-03-gyeongsang-day-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "render-04-gyeongsang-night",
+      "group": "render",
+      "mood": "night",
+      "title": "경상감영1길 100 — 야간",
+      "place": "대구 · 경상감영1길 100",
+      "desc": "같은 구도의 야간 연출. 어두운 파사드 위 간판과 창호 조명이 또렷하게 살아납니다.",
+      "file": "assets/signage/render-04-gyeongsang-night.webp",
+      "card": "assets/signage/render-04-gyeongsang-night-card.webp",
+      "size": [
+        1600,
+        1075
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "render-05-jinbo-day",
+      "group": "render",
+      "mood": "day",
+      "title": "진보면소재지 가로경관 — 주간",
+      "place": "경북 청송 · 진보면",
+      "desc": "진보면소재지 가로경관 간판개선사업의 주간 3D 투시도.",
+      "file": "assets/signage/render-05-jinbo-day.webp",
+      "card": "assets/signage/render-05-jinbo-day-card.webp",
+      "size": [
+        1600,
+        1000
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "render-06-jinbo-night",
+      "group": "render",
+      "mood": "night",
+      "title": "진보면소재지 가로경관 — 야간",
+      "place": "경북 청송 · 진보면",
+      "desc": "같은 구도의 야간 연출. 간판 선 조명이 거리를 따라 이어집니다.",
+      "file": "assets/signage/render-06-jinbo-night.webp",
+      "card": "assets/signage/render-06-jinbo-night-card.webp",
+      "size": [
+        1600,
+        984
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "render-07-dalseong-a-day",
+      "group": "render",
+      "mood": "day",
+      "title": "달성 관문 간판개선사업 — 주간 ①",
+      "place": "대구 달성",
+      "desc": "명품가구프라자·대양공조·천지부동산·드림장갑 일대의 주간 투시도.",
+      "file": "assets/signage/render-07-dalseong-a-day.webp",
+      "card": "assets/signage/render-07-dalseong-a-day-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "render-08-dalseong-a-night",
+      "group": "render",
+      "mood": "night",
+      "title": "달성 관문 간판개선사업 — 야간 ①",
+      "place": "대구 달성",
+      "desc": "같은 구도의 야간 연출. 간판 조명이 도로변 건물을 차분하게 밝힙니다.",
+      "file": "assets/signage/render-08-dalseong-a-night.webp",
+      "card": "assets/signage/render-08-dalseong-a-night-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "render-09-dalseong-b-day",
+      "group": "render",
+      "mood": "day",
+      "title": "달성 관문 간판개선사업 — 주간 ②",
+      "place": "대구 달성",
+      "desc": "옥포한의원·야무진옷수선·하얀세탁·천년식당 일대의 주간 투시도.",
+      "file": "assets/signage/render-09-dalseong-b-day.webp",
+      "card": "assets/signage/render-09-dalseong-b-day-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "render-10-dalseong-b-night",
+      "group": "render",
+      "mood": "night",
+      "title": "달성 관문 간판개선사업 — 야간 ②",
+      "place": "대구 달성",
+      "desc": "같은 구도의 야간 연출. 간판과 창호 조명이 건물의 리듬을 살립니다.",
+      "file": "assets/signage/render-10-dalseong-b-night.webp",
+      "card": "assets/signage/render-10-dalseong-b-night-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "render-11-palm-front-day",
+      "group": "render",
+      "mood": "day",
+      "title": "Palm tour · MU story 포토존 아치 — 주간",
+      "place": "포토존 아치",
+      "desc": "정원 입구 포토존 아치와 격자 구조물, 로고 타이포를 얹은 주간 렌더.",
+      "file": "assets/signage/render-11-palm-front-day.webp",
+      "card": "assets/signage/render-11-palm-front-day-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "render-12-palm-front-night",
+      "group": "render",
+      "mood": "night",
+      "title": "Palm tour · MU story 포토존 아치 — 야간",
+      "place": "포토존 아치",
+      "desc": "같은 구도의 야간 연출. 조명기둥과 아치 내부 조명이 산책로를 밝힙니다.",
+      "file": "assets/signage/render-12-palm-front-night.webp",
+      "card": "assets/signage/render-12-palm-front-night-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "render-13-palm-side-day",
+      "group": "render",
+      "mood": "day",
+      "title": "Palm tour 포토존 아치 — 주간 (측면)",
+      "place": "포토존 아치",
+      "desc": "낮은 앵글에서 올려다본 측면 투시도. 아치와 격자 구조의 입체감을 보여 줍니다.",
+      "file": "assets/signage/render-13-palm-side-day.webp",
+      "card": "assets/signage/render-13-palm-side-day-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "render-14-palm-side-night",
+      "group": "render",
+      "mood": "night",
+      "title": "Palm tour 포토존 아치 — 야간 (측면)",
+      "place": "포토존 아치",
+      "desc": "같은 측면 구도의 야간 연출.",
+      "file": "assets/signage/render-14-palm-side-night.webp",
+      "card": "assets/signage/render-14-palm-side-night-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "render-15-promise-day",
+      "group": "render",
+      "mood": "day",
+      "title": "PROMISE BAR — 주간 파사드",
+      "place": "PROMISE BAR · GALLERY",
+      "desc": "PROMISE BAR·PROMISE GALLERY가 들어선 거리 모서리 건물의 주간 파사드 투시도.",
+      "file": "assets/signage/render-15-promise-day.webp",
+      "card": "assets/signage/render-15-promise-day-card.webp",
+      "size": [
+        1600,
+        1116
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "render-16-italy-night",
+      "group": "render",
+      "mood": "night",
+      "title": "ITALY & ITALY — 야간 파사드",
+      "place": "ITALY & ITALY",
+      "desc": "야간 파사드 연출. ITALY & ITALY 간판과 꽃 장식, 상단 조명 라인이 어우러집니다.",
+      "file": "assets/signage/render-16-italy-night.webp",
+      "card": "assets/signage/render-16-italy-night-card.webp",
+      "size": [
+        1600,
+        1209
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    }
+  ],
+  "sculptures": [
+    {
+      "id": 17,
+      "slug": "sculpture-01-dgb2023-night",
+      "group": "public",
+      "mood": "night",
+      "title": "DGB 2023 토네이도 조형물 — 야간",
+      "place": "대구 · DGB 2023",
+      "desc": "‘날려버리고! 침산 대구경북’ — 회전하는 토네이도 LED 조형물의 야간 연출 도판.",
+      "file": "assets/signage/sculpture-01-dgb2023-night.webp",
+      "card": "assets/signage/sculpture-01-dgb2023-night-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "sculpture-02-dgb2023-day",
+      "group": "public",
+      "mood": "day",
+      "title": "DGB 2023 토네이도 조형물 — 주간",
+      "place": "대구 · DGB 2023",
+      "desc": "토네이도 조형물의 주간 설치 뷰와 주변 광장 연출을 담은 도판.",
+      "file": "assets/signage/sculpture-02-dgb2023-day.webp",
+      "card": "assets/signage/sculpture-02-dgb2023-day-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "sculpture-03-dgb2023-plan",
+      "group": "public",
+      "mood": "plan",
+      "title": "DGB 2023 토네이도 조형물 — 설계 도판",
+      "place": "대구 · DGB 2023",
+      "desc": "높이 7,500mm·직경 8,500mm, LED 모듈과 중력 회전 구조를 정리한 설계 도판.",
+      "file": "assets/signage/sculpture-03-dgb2023-plan.webp",
+      "card": "assets/signage/sculpture-03-dgb2023-plan-card.webp",
+      "size": [
+        1600,
+        1130
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "sculpture-04-dgb2021-night",
+      "group": "public",
+      "mood": "night",
+      "title": "DGB 2021 날개 아치 조형물 — 야간",
+      "place": "대구 · DGB 2021",
+      "desc": "‘2021 Daegu, Dream, Dazzling’ — 날개 형상 아치 조형물의 야간 연출.",
+      "file": "assets/signage/sculpture-04-dgb2021-night.webp",
+      "card": "assets/signage/sculpture-04-dgb2021-night-card.webp",
+      "size": [
+        1600,
+        813
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "sculpture-05-dgb2021-day",
+      "group": "public",
+      "mood": "day",
+      "title": "DGB 2021 날개 아치 조형물 — 주간",
+      "place": "대구 · DGB 2021",
+      "desc": "같은 날개 아치의 주간 연출과 광장 배치.",
+      "file": "assets/signage/sculpture-05-dgb2021-day.webp",
+      "card": "assets/signage/sculpture-05-dgb2021-day-card.webp",
+      "size": [
+        1600,
+        813
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 22,
+      "slug": "sculpture-06-dgb2019-aerial",
+      "group": "public",
+      "mood": "aerial",
+      "title": "DGB 2019 새둥지 조형물 — 조감",
+      "place": "대구 · DGB 2019",
+      "desc": "‘2019 Together, Daegu’ — 새둥지를 모티브로 한 경관조형물의 조감 투시도.",
+      "file": "assets/signage/sculpture-06-dgb2019-aerial.webp",
+      "card": "assets/signage/sculpture-06-dgb2019-aerial-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "sculpture-07-dgb2019-night",
+      "group": "public",
+      "mood": "night",
+      "title": "DGB 2019 새둥지 조형물 — 야간",
+      "place": "대구 · DGB 2019",
+      "desc": "조형물 상부의 발광 그래픽과 나무·조명 배치를 담은 야간 클로즈업.",
+      "file": "assets/signage/sculpture-07-dgb2019-night.webp",
+      "card": "assets/signage/sculpture-07-dgb2019-night-card.webp",
+      "size": [
+        1600,
+        900
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "sculpture-08-park-fountain",
+      "group": "public",
+      "mood": "day",
+      "title": "소공원 · 벽천 조형물",
+      "place": "보행자 광장",
+      "desc": "보행자 광장과 어우러진 원형 조형물·벽천의 조감 투시도.",
+      "file": "assets/signage/sculpture-08-park-fountain.webp",
+      "card": "assets/signage/sculpture-08-park-fountain-card.webp",
+      "size": [
+        1600,
+        970
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    }
+  ],
+  "packaging": [
+    {
+      "id": 1,
+      "slug": "packaging-01-ivory-simple",
+      "label": "아이보리 심플안",
+      "file": "assets/packaging/packaging-01-ivory-simple.webp",
+      "card": "assets/packaging/packaging-01-ivory-simple-card.webp",
+      "size": [
+        1400,
+        788
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "packaging-02-darkbrown-red-front",
+      "label": "다크브라운 · 레드 정면",
+      "file": "assets/packaging/packaging-02-darkbrown-red-front.webp",
+      "card": "assets/packaging/packaging-02-darkbrown-red-front-card.webp",
+      "size": [
+        1400,
+        788
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "packaging-03-darkbrown-red-side",
+      "label": "다크브라운 · 레드 측면",
+      "file": "assets/packaging/packaging-03-darkbrown-red-side.webp",
+      "card": "assets/packaging/packaging-03-darkbrown-red-side-card.webp",
+      "size": [
+        1400,
+        788
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "packaging-04-red-darkbrown-front",
+      "label": "레드 · 다크브라운 정면",
+      "file": "assets/packaging/packaging-04-red-darkbrown-front.webp",
+      "card": "assets/packaging/packaging-04-red-darkbrown-front-card.webp",
+      "size": [
+        1400,
+        788
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "packaging-05-red-darkbrown-side",
+      "label": "레드 · 다크브라운 측면",
+      "file": "assets/packaging/packaging-05-red-darkbrown-side.webp",
+      "card": "assets/packaging/packaging-05-red-darkbrown-side-card.webp",
+      "size": [
+        1400,
+        788
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "packaging-06-sky-red-front",
+      "label": "하늘 · 레드 정면",
+      "file": "assets/packaging/packaging-06-sky-red-front.webp",
+      "card": "assets/packaging/packaging-06-sky-red-front-card.webp",
+      "size": [
+        1400,
+        969
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "packaging-07-sky-red-side",
+      "label": "하늘 · 레드 측면",
+      "file": "assets/packaging/packaging-07-sky-red-side.webp",
+      "card": "assets/packaging/packaging-07-sky-red-side-card.webp",
+      "size": [
+        1400,
+        966
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "packaging-08-ivory-darkbrown-front",
+      "label": "아이보리 · 다크브라운 정면",
+      "file": "assets/packaging/packaging-08-ivory-darkbrown-front.webp",
+      "card": "assets/packaging/packaging-08-ivory-darkbrown-front-card.webp",
+      "size": [
+        1400,
+        984
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "packaging-09-ivory-darkbrown-side",
+      "label": "아이보리 · 다크브라운 측면",
+      "file": "assets/packaging/packaging-09-ivory-darkbrown-side.webp",
+      "card": "assets/packaging/packaging-09-ivory-darkbrown-side-card.webp",
+      "size": [
+        1400,
+        956
+      ],
+      "cardSize": [
+        840,
+        525
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "slug": "chumuseon",
+      "label": "최무선로 204",
+      "title": "영천 최무선로 204",
+      "place": "경북 영천 · 최무선로 204",
+      "note": "입주 건물 간판을 한 번에 정비한 입면. 주간과 야간의 표정이 완전히 달라집니다.",
+      "aspect": [
+        16,
+        9
+      ],
+      "day": "assets/compare/chumuseon-day.webp",
+      "night": "assets/compare/chumuseon-night.webp",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "slug": "gyeongsang",
+      "label": "경상감영1길 100",
+      "title": "경상감영1길 100",
+      "place": "대구 · 경상감영1길 100",
+      "note": "공원김밥&커피·장터국수·다원·경유스튜디오 — 모서리 건물의 주·야 연출.",
+      "aspect": [
+        3,
+        2
+      ],
+      "day": "assets/compare/gyeongsang-day.webp",
+      "night": "assets/compare/gyeongsang-night.webp",
+      "size": [
+        1600,
+        1066
+      ]
+    },
+    {
+      "slug": "jinbo",
+      "label": "진보면",
+      "title": "진보면소재지 가로경관",
+      "place": "경북 청송 · 진보면",
+      "note": "아름다운 풍경, 노래가 되다 — 마을 중심가 간판개선사업의 주·야 투시도.",
+      "aspect": [
+        8,
+        5
+      ],
+      "day": "assets/compare/jinbo-day.webp",
+      "night": "assets/compare/jinbo-night.webp",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "slug": "dalseong-a",
+      "label": "달성 관문 ①",
+      "title": "달성 관문 간판개선사업 ①",
+      "place": "대구 달성",
+      "note": "명품가구프라자·대양공조·천지부동산·드림장갑 일대.",
+      "aspect": [
+        16,
+        9
+      ],
+      "day": "assets/compare/dalseong-a-day.webp",
+      "night": "assets/compare/dalseong-a-night.webp",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "slug": "dalseong-b",
+      "label": "달성 관문 ②",
+      "title": "달성 관문 간판개선사업 ②",
+      "place": "대구 달성",
+      "note": "옥포한의원·야무진옷수선·하얀세탁·천년식당 일대.",
+      "aspect": [
+        16,
+        9
+      ],
+      "day": "assets/compare/dalseong-b-day.webp",
+      "night": "assets/compare/dalseong-b-night.webp",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "slug": "palm-arch",
+      "label": "Palm tour 아치",
+      "title": "Palm tour · MU story 포토존 아치",
+      "place": "포토존 아치",
+      "note": "정원 입구 포토존 아치. 조명을 켜면 산책로의 밤 풍경이 됩니다.",
+      "aspect": [
+        16,
+        9
+      ],
+      "day": "assets/compare/palm-arch-day.webp",
+      "night": "assets/compare/palm-arch-night.webp",
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ]
+}

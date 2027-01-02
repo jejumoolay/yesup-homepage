@@ -1,0 +1,744 @@
+{
+  "source": "CI_BI.pdf (4 pages, 2x5 grid)",
+  "count": 40,
+  "categories": [
+    {
+      "key": "all",
+      "label": "전체"
+    },
+    {
+      "key": "corp",
+      "label": "기업·기술·건설"
+    },
+    {
+      "key": "food",
+      "label": "카페·식품·농원"
+    },
+    {
+      "key": "local",
+      "label": "로컬·체험·공방"
+    }
+  ],
+  "logos": [
+    {
+      "id": 1,
+      "file": "ci-bi-01-sdtech.webp",
+      "name": "SDTech",
+      "slug": "sdtech",
+      "detail": "SDTech (Strain & Displacement)",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 1,
+        "row": 1,
+        "col": 1
+      },
+      "size": [
+        760,
+        238
+      ]
+    },
+    {
+      "id": 2,
+      "file": "ci-bi-02-irodeo.webp",
+      "name": "이로더",
+      "slug": "irodeo",
+      "detail": "이로더 핸드드립",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 1,
+        "row": 1,
+        "col": 2
+      },
+      "size": [
+        760,
+        310
+      ]
+    },
+    {
+      "id": 3,
+      "file": "ci-bi-03-lab-for-you.webp",
+      "name": "랩포유 컴퍼니",
+      "slug": "lab-for-you",
+      "detail": "LAB FOR YOU 랩포유 컴퍼니",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 1,
+        "row": 2,
+        "col": 1
+      },
+      "size": [
+        760,
+        603
+      ]
+    },
+    {
+      "id": 4,
+      "file": "ci-bi-04-elim-construction.webp",
+      "name": "엘림종합건설(주)",
+      "slug": "elim-construction",
+      "detail": "엘림종합건설(주) ELIM CONSTRUCTION",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 1,
+        "row": 2,
+        "col": 2
+      },
+      "size": [
+        760,
+        213
+      ]
+    },
+    {
+      "id": 5,
+      "file": "ci-bi-05-dyne-oceano.webp",
+      "name": "DYNE OCEANO",
+      "slug": "dyne-oceano",
+      "detail": "DYNE OCEANO Hotel & Resort",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 1,
+        "row": 3,
+        "col": 1
+      },
+      "size": [
+        735,
+        760
+      ]
+    },
+    {
+      "id": 6,
+      "file": "ci-bi-06-ky-special-vehicle.webp",
+      "name": "Ky Special vehicle",
+      "slug": "ky-special-vehicle",
+      "detail": "Ky Special vehicle",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 1,
+        "row": 3,
+        "col": 2
+      },
+      "size": [
+        760,
+        571
+      ]
+    },
+    {
+      "id": 7,
+      "file": "ci-bi-07-namumangchi.webp",
+      "name": "나무망치 목공방",
+      "slug": "namumangchi",
+      "detail": "나무망치 목공방 Wooden hammer Woodworking",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 1,
+        "row": 4,
+        "col": 1
+      },
+      "size": [
+        760,
+        500
+      ]
+    },
+    {
+      "id": 8,
+      "file": "ci-bi-08-aso.webp",
+      "name": "aso.",
+      "slug": "aso",
+      "detail": "aso. Bio Technician Company",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 1,
+        "row": 4,
+        "col": 2
+      },
+      "size": [
+        760,
+        344
+      ]
+    },
+    {
+      "id": 9,
+      "file": "ci-bi-09-ngs-center.webp",
+      "name": "NGS CENTER",
+      "slug": "ngs-center",
+      "detail": "NGS CENTER 차세대시퀀싱연구센터",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 1,
+        "row": 5,
+        "col": 1
+      },
+      "size": [
+        760,
+        211
+      ]
+    },
+    {
+      "id": 10,
+      "file": "ci-bi-10-namuwa-saramdeul.webp",
+      "name": "나무와사람들",
+      "slug": "namuwa-saramdeul",
+      "detail": "나무와사람들 인테리어·건설·주택시공",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 1,
+        "row": 5,
+        "col": 2
+      },
+      "size": [
+        760,
+        226
+      ]
+    },
+    {
+      "id": 11,
+      "file": "ci-bi-11-osara.webp",
+      "name": "OSARA",
+      "slug": "osara",
+      "detail": "OSARA MADE IN KOREA",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 2,
+        "row": 1,
+        "col": 1
+      },
+      "size": [
+        760,
+        644
+      ]
+    },
+    {
+      "id": 12,
+      "file": "ci-bi-12-table-farm.webp",
+      "name": "TABLE FARM",
+      "slug": "table-farm",
+      "detail": "TABLE FARM",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 2,
+        "row": 1,
+        "col": 2
+      },
+      "size": [
+        760,
+        591
+      ]
+    },
+    {
+      "id": 13,
+      "file": "ci-bi-13-msg.webp",
+      "name": "MSG",
+      "slug": "msg",
+      "detail": "MSG Matronly Swain Group",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 2,
+        "row": 2,
+        "col": 1
+      },
+      "size": [
+        760,
+        516
+      ]
+    },
+    {
+      "id": 14,
+      "file": "ci-bi-14-jinida.webp",
+      "name": "Jinida (지니다)",
+      "slug": "jinida",
+      "detail": "Jinida 지니다 천연조미간장",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 2,
+        "row": 2,
+        "col": 2
+      },
+      "size": [
+        760,
+        303
+      ]
+    },
+    {
+      "id": 15,
+      "file": "ci-bi-15-seoldalwon.webp",
+      "name": "설달원",
+      "slug": "seoldalwon",
+      "detail": "설달원 설레임을 담은 농원",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 2,
+        "row": 3,
+        "col": 1
+      },
+      "size": [
+        760,
+        415
+      ]
+    },
+    {
+      "id": 16,
+      "file": "ci-bi-16-arisu.webp",
+      "name": "아리수연구회",
+      "slug": "arisu",
+      "detail": "아리수연구회 Yeongcheon Apple ARISU Research Group",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 2,
+        "row": 3,
+        "col": 2
+      },
+      "size": [
+        760,
+        280
+      ]
+    },
+    {
+      "id": 17,
+      "file": "ci-bi-17-semyoung.webp",
+      "name": "SEMYEONG",
+      "slug": "semyoung",
+      "detail": "SEMYEONG",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 2,
+        "row": 4,
+        "col": 1
+      },
+      "size": [
+        760,
+        183
+      ]
+    },
+    {
+      "id": 18,
+      "file": "ci-bi-18-step-on.webp",
+      "name": "STEP ON",
+      "slug": "step-on",
+      "detail": "STEP ON NON-SLIP PAD",
+      "category": "corp",
+      "categoryLabel": "기업·기술·건설",
+      "source": {
+        "page": 2,
+        "row": 4,
+        "col": 2
+      },
+      "size": [
+        760,
+        265
+      ]
+    },
+    {
+      "id": 19,
+      "file": "ci-bi-19-hyang-dam-photo.webp",
+      "name": "향기담은 사진관",
+      "slug": "hyang-dam-photo",
+      "detail": "향기담은 사진관 HYANG-DAM PHOTOGRAPHY",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 2,
+        "row": 5,
+        "col": 1
+      },
+      "size": [
+        760,
+        526
+      ]
+    },
+    {
+      "id": 20,
+      "file": "ci-bi-20-circle-symbol.webp",
+      "name": "원형 심볼 로고 (이름 미표기)",
+      "slug": "circle-symbol",
+      "detail": "원형 심볼 로고 — 이름 미표기",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 2,
+        "row": 5,
+        "col": 2
+      },
+      "size": [
+        760,
+        760
+      ]
+    },
+    {
+      "id": 21,
+      "file": "ci-bi-21-ice-wink.webp",
+      "name": "아이스 윙크",
+      "slug": "ice-wink",
+      "detail": "아이스 윙크 스케이팅 & 컬링 플레이",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 3,
+        "row": 1,
+        "col": 1
+      },
+      "size": [
+        760,
+        296
+      ]
+    },
+    {
+      "id": 22,
+      "file": "ci-bi-22-curling-play.webp",
+      "name": "컬링플레이",
+      "slug": "curling-play",
+      "detail": "컬링플레이 CURLING PLAY",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 3,
+        "row": 1,
+        "col": 2
+      },
+      "size": [
+        760,
+        290
+      ]
+    },
+    {
+      "id": 23,
+      "file": "ci-bi-23-roller-olle.webp",
+      "name": "롤러올레",
+      "slug": "roller-olle",
+      "detail": "롤러올레 ROLLER OLLE 실내 롤러스케이트장",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 3,
+        "row": 2,
+        "col": 1
+      },
+      "size": [
+        760,
+        632
+      ]
+    },
+    {
+      "id": 24,
+      "file": "ci-bi-24-daniel-variety.webp",
+      "name": "다니엘 잡화상회",
+      "slug": "daniel-variety",
+      "detail": "다니엘 잡화상회 Daniel Variety Store",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 3,
+        "row": 2,
+        "col": 2
+      },
+      "size": [
+        760,
+        274
+      ]
+    },
+    {
+      "id": 25,
+      "file": "ci-bi-25-cobanul.webp",
+      "name": "코바늘",
+      "slug": "cobanul",
+      "detail": "코바늘 crochet shop COBANUL",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 3,
+        "row": 3,
+        "col": 1
+      },
+      "size": [
+        760,
+        392
+      ]
+    },
+    {
+      "id": 26,
+      "file": "ci-bi-26-dasi-bom.webp",
+      "name": "다시봄",
+      "slug": "dasi-bom",
+      "detail": "다시봄 Spring Again See you Again",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 3,
+        "row": 3,
+        "col": 2
+      },
+      "size": [
+        760,
+        457
+      ]
+    },
+    {
+      "id": 27,
+      "file": "ci-bi-27-bom-ui-aideul.webp",
+      "name": "봄의아이들",
+      "slug": "bom-ui-aideul",
+      "detail": "봄의아이들 春子네",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 3,
+        "row": 4,
+        "col": 1
+      },
+      "size": [
+        760,
+        383
+      ]
+    },
+    {
+      "id": 28,
+      "file": "ci-bi-28-tongkeun-kodari.webp",
+      "name": "통큰코다리",
+      "slug": "tongkeun-kodari",
+      "detail": "통큰코다리",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 3,
+        "row": 4,
+        "col": 2
+      },
+      "size": [
+        760,
+        338
+      ]
+    },
+    {
+      "id": 29,
+      "file": "ci-bi-29-sohyang.webp",
+      "name": "소향 (행복한밥상)",
+      "slug": "sohyang",
+      "detail": "소향 행복한밥상",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 3,
+        "row": 5,
+        "col": 1
+      },
+      "size": [
+        760,
+        396
+      ]
+    },
+    {
+      "id": 30,
+      "file": "ci-bi-30-coffee-temperature.webp",
+      "name": "커피의온도",
+      "slug": "coffee-temperature",
+      "detail": "커피의온도 Temperature of the coffee",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 3,
+        "row": 5,
+        "col": 2
+      },
+      "size": [
+        760,
+        269
+      ]
+    },
+    {
+      "id": 31,
+      "file": "ci-bi-31-daegu-palgong.webp",
+      "name": "대구팔공 명품산행",
+      "slug": "daegu-palgong",
+      "detail": "대구팔공 명품산행 SINCE 2008",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 4,
+        "row": 1,
+        "col": 1
+      },
+      "size": [
+        760,
+        688
+      ]
+    },
+    {
+      "id": 32,
+      "file": "ci-bi-32-lala-allthings.webp",
+      "name": "라라만물상",
+      "slug": "lala-allthings",
+      "detail": "라라만물상 ALL THINGS SHOP",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 4,
+        "row": 1,
+        "col": 2
+      },
+      "size": [
+        760,
+        380
+      ]
+    },
+    {
+      "id": 33,
+      "file": "ci-bi-33-san-ojingeo.webp",
+      "name": "잘떴다 산오징어",
+      "slug": "san-ojingeo",
+      "detail": "잘떴다 산오징어",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 4,
+        "row": 2,
+        "col": 1
+      },
+      "size": [
+        760,
+        429
+      ]
+    },
+    {
+      "id": 34,
+      "file": "ci-bi-34-jeju-eomuk.webp",
+      "name": "제주어묵",
+      "slug": "jeju-eomuk",
+      "detail": "제주어묵 JEJU FISH CAKE",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 4,
+        "row": 2,
+        "col": 2
+      },
+      "size": [
+        760,
+        720
+      ]
+    },
+    {
+      "id": 35,
+      "file": "ci-bi-35-pureun-geongangwon.webp",
+      "name": "푸른건강원",
+      "slug": "pureun-geongangwon",
+      "detail": "푸른건강원 행복한 하루·푸른 삶",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 4,
+        "row": 3,
+        "col": 1
+      },
+      "size": [
+        760,
+        267
+      ]
+    },
+    {
+      "id": 36,
+      "file": "ci-bi-36-jeju-minari.webp",
+      "name": "더좋은 제주미나리",
+      "slug": "jeju-minari",
+      "detail": "더좋은 제주미나리",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 4,
+        "row": 3,
+        "col": 2
+      },
+      "size": [
+        760,
+        322
+      ]
+    },
+    {
+      "id": 37,
+      "file": "ci-bi-37-cafe-horanghorang.webp",
+      "name": "카페 호랑호랑",
+      "slug": "cafe-horanghorang",
+      "detail": "카페 호랑호랑 CAFE HORANG HORANG",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 4,
+        "row": 4,
+        "col": 1
+      },
+      "size": [
+        760,
+        759
+      ]
+    },
+    {
+      "id": 38,
+      "file": "ci-bi-38-simya-sikdang.webp",
+      "name": "심야식당 내일은 어디감?",
+      "slug": "simya-sikdang",
+      "detail": "심야식당 내일은 어디감? Where are you going tomorrow?",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 4,
+        "row": 4,
+        "col": 2
+      },
+      "size": [
+        760,
+        420
+      ]
+    },
+    {
+      "id": 39,
+      "file": "ci-bi-39-blanc-sea.webp",
+      "name": "블랑시아 (Blanc Sea)",
+      "slug": "blanc-sea",
+      "detail": "블랑시아 Blanc Sea 와인앤브런치 카페",
+      "category": "food",
+      "categoryLabel": "카페·식품·농원",
+      "source": {
+        "page": 4,
+        "row": 5,
+        "col": 1
+      },
+      "size": [
+        760,
+        323
+      ]
+    },
+    {
+      "id": 40,
+      "file": "ci-bi-40-yomang-jini.webp",
+      "name": "요망지니 (YOMANG JINI)",
+      "slug": "yomang-jini",
+      "detail": "요망지니 YOMANG JINI 공유주차 플랫폼",
+      "category": "local",
+      "categoryLabel": "로컬·체험·공방",
+      "source": {
+        "page": 4,
+        "row": 5,
+        "col": 2
+      },
+      "size": [
+        760,
+        617
+      ]
+    }
+  ]
+}
